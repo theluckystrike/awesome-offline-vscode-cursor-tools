@@ -1,13 +1,13 @@
 # Awesome Offline VS Code & Cursor Tools
 
-A curated directory of **190 zero-cloud, offline extensions and browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (182k+ downloads).
+A curated directory of **192 zero-cloud, offline extensions and 24 browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (182k+ downloads).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in.
 
 ## Quick Links
 
-- **Full Extension Catalog (190 extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
-- **Zero-Cloud Browser Tools (client-side, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
+- **Full Extension Catalog (192 extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
+- **Zero-Cloud Browser Tools (24 client-side tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
 - **Offline Workflow Guides:** [vscode.zovo.one/guides](https://vscode.zovo.one/guides/)
 - **Extension Comparisons:** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
 - **Open VSX Registry (Cursor, Windsurf, VSCodium):** [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo)
@@ -17,10 +17,10 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 - [AI-IDE & MCP](#ai-ide--mcp) (7)
 - [DevOps, Cloud & IaC](#devops-cloud--iac) (42)
 - [Security, IAM & Certificates](#security-iam--certificates) (17)
-- [Data, Databases & ML](#data-databases--ml) (35)
+- [Data, Databases & ML](#data-databases--ml) (37)
 - [Office, Docs & Diagrams](#office-docs--diagrams) (58)
 - [Finance, Healthcare & Embedded](#finance-healthcare--embedded) (31)
-- [Zero-Cloud Browser Tools](#zero-cloud-browser-tools)
+- [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (24)
 - [Installation](#installation)
 - [License](#license)
 
@@ -144,6 +144,8 @@ Query SQLite, DuckDB, Parquet, Arrow, Postgres, MongoDB, Redis, and inspect GGUF
 - [Exodus II File Viewer](https://vscode.zovo.one/extensions/zovo-exo-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-exo-viewer)) - Open Exodus II .exo mesh datasets in VS Code: blocks, node sets, side sets and results variables, read locally with nothing to install.
 - [GGUF Model Header Inspector](https://vscode.zovo.one/extensions/zovo-gguf-inspector/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-gguf-inspector)) - Open GGUF local LLM model files (.gguf) in VS Code, Cursor and Windsurf: metadata, quantization mix, tensor shapes and VRAM estimates from a bounded slice, offline.
 - [Apache ORC File Viewer](https://vscode.zovo.one/extensions/zovo-orc-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-orc-viewer)) - Open Apache ORC binary files (.orc) in VS Code, Cursor and Windsurf: protobuf postscript/footer reader, nested schema tree, stripe offsets and column stats, offline.
+- [FlatBuffers Schema Inspector](https://vscode.zovo.one/extensions/zovo-flatbuffers-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-flatbuffers-viewer)) - Open *.fbs FlatBuffers schema files in VS Code, Cursor and Windsurf: namespace, include, table, struct, enum, union and rpc_service explorer, field ID and default-value table, root_type summary and static compatibility findings, offline.
+- [Apache Thrift IDL Inspector](https://vscode.zovo.one/extensions/zovo-thrift-idl-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-thrift-idl-viewer)) - Open *.thrift Apache Thrift IDL files in VS Code, Cursor and Windsurf: namespace, include, service, method, struct, union, enum and exception explorer, field-ID and required/optional breakdown and static compatibility findings, offline.
 
 ## Office, Docs & Diagrams
 
@@ -246,9 +248,35 @@ Decode FIX, SWIFT MT, ISO 20022, ACH, XBRL, HL7, DICOM, FASTQ, CAN DBC, VCD wave
 
 ## Zero-Cloud Browser Tools
 
-Need to inspect a file without installing an editor extension? Use the client-side browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/). All parsing runs locally in your browser with zero server uploads.
+Need to inspect a file without installing an editor extension? Use the 24 client-side browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/). All parsing runs locally in your browser with zero server uploads.
 
-- Browse the complete browser utility suite: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
+- [Offline JWT & JWKS Decoder](https://vscode.zovo.one/tools/jwt-decoder/) - Decode JWT headers, payloads, expiry times, alg:none warnings, and JWKS keys locally in your browser.
+- [Offline Cron Expression Explainer & Next-10 Calculator](https://vscode.zovo.one/tools/cron-explainer/) - Translate 5-field cron schedules into plain English and calculate the next 10 UTC run times locally.
+- [Offline MCP mcp.json Validator & Secret Leak Scanner](https://vscode.zovo.one/tools/mcp-config-validator/) - Validate mcp.json and claude_desktop_config.json server entries and catch hardcoded API keys before committing.
+- [Offline .env Secret Leak Scanner & .env.example Redactor](https://vscode.zovo.one/tools/env-secret-scanner/) - Scan .env files for leaked API keys, tokens, and duplicate variables, then generate a clean .env.example.
+- [Offline Hex, Base64 & UTF-8 Binary Inspector](https://vscode.zovo.one/tools/hex-base64-inspector/) - Inspect canonical 16-byte hex dumps, Base64, UTF-8 text, integer decoding, and CRC32/SHA-256 hashes locally.
+- [Offline Kubernetes & Docker Compose Security Auditor](https://vscode.zovo.one/tools/k8s-compose-auditor/) - Audit Kubernetes YAML and Docker Compose files for privileged containers, root users, host mounts, and :latest tags.
+- [Offline JSON & JSONL Formatter and Schema Extractor](https://vscode.zovo.one/tools/json-jsonl-formatter/) - Validate JSON or newline-delimited JSONL logs, format or minify output, and infer a JSON Schema locally.
+- [Offline AWS IAM Policy Least-Privilege & Wildcard Auditor](https://vscode.zovo.one/tools/iam-policy-auditor/) - Analyze AWS IAM policy JSON for Action:* wildcards, privilege escalation paths, and missing Condition blocks.
+- [Offline X.509 PEM Certificate Decoder & Expiry Checker](https://vscode.zovo.one/tools/x509-cert-decoder/) - Decode X.509 PEM certificates, SAN hostnames, issuer details, key algorithms, and expiry dates locally in your browser.
+- [Offline DNS Zone & SPF/DMARC Lookup Counter & Auditor](https://vscode.zovo.one/tools/dns-spf-dmarc-checker/) - Parse BIND DNS zone files, count SPF DNS lookups against the 10-lookup RFC limit, and audit DMARC policies locally.
+- [Offline SBOM (CycloneDX / SPDX) License & Component Auditor](https://vscode.zovo.one/tools/sbom-license-auditor/) - Audit CycloneDX and SPDX JSON SBOMs for copyleft licenses, missing PURLs, and duplicate package versions offline.
+- [Offline Regex Tester, Match Highlighter & Capture Group Inspector](https://vscode.zovo.one/tools/regex-tester/) - Test JavaScript regular expressions, highlight live matches, inspect named capture groups, and flag ReDoS patterns locally.
+- [Offline GitHub Actions Workflow SHA-Pinning & Permissions Auditor](https://vscode.zovo.one/tools/github-actions-auditor/) - Audit GitHub Actions YAML workflows for unpinned action tags, broad permissions, pull_request_target risks, and script injection.
+- [Offline Terraform .tf / .tfvars Security & Resource Auditor](https://vscode.zovo.one/tools/terraform-hcl-auditor/) - Audit Terraform .tf and .tfvars files for 0.0.0.0/0 security groups, public S3 buckets, unencrypted volumes, and hardcoded secrets.
+- [Offline Dockerfile Security & Layer Cache Auditor](https://vscode.zovo.one/tools/dockerfile-auditor/) - Audit Dockerfiles for root users, :latest base images, secret ENV leaks, and COPY order issues that break layer caching.
+- [Offline CSV / TSV Delimiter, Column Type & Null Inspector](https://vscode.zovo.one/tools/csv-tsv-schema-inspector/) - Detect CSV and TSV delimiters, infer column types, count nulls and ragged rows, and generate a JSON Schema or SQL DDL locally.
+- [Offline SQL Formatter & Query Analyzer](https://vscode.zovo.one/tools/sql-formatter/) - Format SQL queries, normalize keywords, inspect referenced tables and joins, and catch risky clauses like DELETE without WHERE locally.
+- [Offline YAML <-> JSON Converter & Indentation Validator](https://vscode.zovo.one/tools/yaml-json-converter/) - Convert YAML to JSON or JSON to YAML locally while catching tab indentation errors, duplicate keys, and broken quotes.
+- [Offline Base64, URL & Hash Inspector](https://vscode.zovo.one/tools/url-base64-encoder/) - Encode and decode Base64, Base64URL, and URL query strings, and compute SHA-256 and SHA-512 hashes locally with Web Crypto.
+- [Offline Mermaid Diagram Syntax Checker & Node/Edge Counter](https://vscode.zovo.one/tools/mermaid-syntax-checker/) - Validate Mermaid diagram headers, balanced subgraph blocks, and quoted labels, and count nodes and edges locally.
+- [Offline OpenAPI / Swagger Endpoint & Security Auditor](https://vscode.zovo.one/tools/openapi-swagger-auditor/) - Audit OpenAPI 3.x and Swagger 2.0 specs for missing auth security schemes, HTTP servers, missing operationIds, and endpoint coverage locally.
+- [Offline GraphQL SDL Type, Query & Deprecation Inspector](https://vscode.zovo.one/tools/graphql-schema-auditor/) - Parse GraphQL SDL files to inventory types, root Query and Mutation fields, @deprecated directives, and unbounded list fields locally.
+- [Offline SSH Config Host, ProxyJump & Security Auditor](https://vscode.zovo.one/tools/ssh-config-auditor/) - Audit ~/.ssh/config Host blocks, ProxyJump chains, ForwardAgent exposure, StrictHostKeyChecking settings, and weak ciphers locally.
+- [Offline Prometheus & Alertmanager YAML Rule Auditor](https://vscode.zovo.one/tools/prometheus-alert-auditor/) - Audit Prometheus alerting rules and Alertmanager YAML for missing for: durations, missing severity or runbook_url, PromQL range errors, and hardcoded webhook tokens.
+
+Additional hubs:
+- Browse all 24 browser utilities: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
 - Read offline format guides and troubleshooting references: [https://vscode.zovo.one/guides/](https://vscode.zovo.one/guides/)
 - Compare offline viewers side by side: [https://vscode.zovo.one/compare/](https://vscode.zovo.one/compare/)
 
@@ -270,7 +298,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 190 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
+Browse all 192 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
 
 ## License
 
