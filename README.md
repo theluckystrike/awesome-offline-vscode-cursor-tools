@@ -1,6 +1,6 @@
 # Awesome Offline VS Code & Cursor Tools
 
-A curated directory of **246 zero-cloud, offline Open VSX extensions and 50 offline browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (194,000+ downloads).
+A curated directory of **284 zero-cloud, offline Open VSX extensions and 63 offline browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (200,000+ downloads).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in.
 
@@ -8,21 +8,21 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 
 - **Open VSX Hub (Cursor, Windsurf, VSCodium, Trae, Antigravity, Kiro):** [vscode.zovo.one/open-vsx](https://vscode.zovo.one/open-vsx/)
 - **Enterprise & Security-First Teams (Zero-Cloud, Team of 5 for $59 once):** [vscode.zovo.one/enterprise](https://vscode.zovo.one/enterprise/)
-- **Full Extension Catalog (246 Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
-- **Zero-Cloud Browser Tools (50 offline browser tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
+- **Full Extension Catalog (284 Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
+- **Zero-Cloud Browser Tools (63 offline browser tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
 - **Offline Workflow Guides (65 guides):** [vscode.zovo.one/guides](https://vscode.zovo.one/guides/)
 - **Extension Comparisons (55 comparisons):** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
 - **Open VSX Registry:** [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo)
 
 ## Contents
 
-- [AI-IDE & MCP](#ai-ide--mcp) (10)
-- [DevOps, Cloud & IaC](#devops-cloud--iac) (64)
-- [Security, IAM & Certificates](#security-iam--certificates) (19)
-- [Data, Databases & ML](#data-databases--ml) (44)
-- [Office, Docs & Diagrams](#office-docs--diagrams) (78)
-- [Finance, Healthcare & Embedded](#finance-healthcare--embedded) (31)
-- [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (50)
+- [AI-IDE & MCP](#ai-ide--mcp) (13)
+- [DevOps, Cloud & IaC](#devops-cloud--iac) (69)
+- [Security, IAM & Certificates](#security-iam--certificates) (21)
+- [Data, Databases & ML](#data-databases--ml) (51)
+- [Office, Docs & Diagrams](#office-docs--diagrams) (98)
+- [Finance, Healthcare & Embedded](#finance-healthcare--embedded) (32)
+- [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (63)
 - [Installation](#installation)
 - [License](#license)
 
@@ -40,6 +40,9 @@ Inspect MCP configs, AI rules, Claude hooks, agent histories, and local usage wi
 - [Copilot & AI Prompt Inspector](https://vscode.zovo.one/extensions/zovo-copilot-instructions-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-copilot-instructions-viewer)) - Open copilot-instructions.md, *.instructions.md, *.prompt.md and .windsurfrules files in VS Code, Cursor and Windsurf: frontmatter applyTo globs, section and rule breakdown, token budget, conflicting directives and secret or prompt-injection warnings, offline.
 - [AI Agent & LangGraph Viewer](https://vscode.zovo.one/extensions/zovo-langchain-crewai-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-langchain-crewai-config-viewer)) - Inspect langgraph.json, agents.yaml, tasks.yaml and crew.yaml offline in VS Code, Cursor and Windsurf: agent-to-tool graph, model/provider/temperature summary, and hardcoded API key and prompt hygiene audit.
 - [Ollama & vLLM Model Viewer](https://vscode.zovo.one/extensions/zovo-ollama-vllm-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-ollama-vllm-config-viewer)) - Inspect Modelfile, litellm_config.yaml and vllm.yaml offline in VS Code, Cursor and Windsurf: base model, quantization and VRAM estimate, context/temperature parameters, and system prompt and API-key hygiene audit.
+- [Jupyter Notebook .ipynb View](https://vscode.zovo.one/extensions/zovo-ipynb-notebook-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-ipynb-notebook-viewer)) - Inspect Jupyter .ipynb notebooks offline in VS Code, Cursor and Windsurf without a Python kernel: cells, markdown, outputs, execution order and secret hygiene audit.
+- [Quarto QMD & Config Viewer](https://vscode.zovo.one/extensions/zovo-quarto-qmd-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-quarto-qmd-viewer)) - Inspect .qmd notebooks and _quarto.yml configs offline in VS Code, Cursor and Windsurf: YAML frontmatter, code chunks, package imports and credential leak checks.
+- [Windsurf & Cline Rules View](https://vscode.zovo.one/extensions/zovo-windsurf-cline-inspector/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-windsurf-cline-inspector)) - Inspect .windsurfrules, .clinerules, .cursorrules, .cursorignore, .roorules and codex.md offline in VS Code, Cursor and Windsurf: token budgets, rule sections and security audit.
 
 ## DevOps, Cloud & IaC
 
@@ -109,6 +112,11 @@ Visualize Kubernetes manifests, Terraform HCL/state, CI/CD pipelines, reverse pr
 - [Pulumi & AWS CDK Config Viewer](https://vscode.zovo.one/extensions/zovo-pulumi-cdk-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-pulumi-cdk-config-viewer)) - Inspect Pulumi.yaml, Pulumi stack configs, cdk.json, cdk.context.json and CDK CloudFormation templates offline in VS Code, Cursor and Windsurf: stack summary, secret encryption check, IAM and feature-flag audit.
 - [Vercel & Netlify Config Viewer](https://vscode.zovo.one/extensions/zovo-vercel-netlify-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-vercel-netlify-config-viewer)) - Open vercel.json, netlify.toml, _redirects and _headers in VS Code, Cursor and Windsurf: route priority map, rewrites, redirects, security headers and CSP audit, cron schedule preview and serverless or edge functions, offline.
 - [Cloudflare Wrangler Inspector](https://vscode.zovo.one/extensions/zovo-wrangler-cf-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-wrangler-cf-viewer)) - Open wrangler.toml, wrangler.jsonc and wrangler.json in VS Code, Cursor and Windsurf: KV, R2, D1, Durable Objects, Queues, Service Bindings, Vectorize, AI, routes, crons and static security findings, offline.
+- [Azure Bicep & Pipelines Viewer](https://vscode.zovo.one/extensions/zovo-azure-bicep-pipelines-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-azure-bicep-pipelines-viewer)) - Inspect *.bicep, *.bicepparam, azure-pipelines.yml and azuredeploy.json offline in VS Code, Cursor and Windsurf: Azure resource matrix, pipeline stages and cloud security audit.
+- [Elastic & Logstash Viewer](https://vscode.zovo.one/extensions/zovo-elastic-logstash-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-elastic-logstash-viewer)) - Inspect elasticsearch.yml, opensearch.yml, logstash.conf, filebeat.yml, fluent-bit.conf, index mappings and ILM JSON offline in VS Code, Cursor and Windsurf: TLS, auth and PII audit.
+- [Postman & Bruno Collection](https://vscode.zovo.one/extensions/zovo-postman-bruno-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-postman-bruno-viewer)) - Inspect .postman_collection.json, .postman_environment.json, .bru and bruno.json API collections offline in VS Code, Cursor and Windsurf: endpoints, auth matrix and secret audit.
+- [RabbitMQ Topology & Config](https://vscode.zovo.one/extensions/zovo-rabbitmq-topology-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-rabbitmq-topology-viewer)) - Inspect RabbitMQ definitions.json, rabbitmq.conf, advanced.config and enabled_plugins offline in VS Code, Cursor and Windsurf: exchanges, queues, bindings, vhosts, TLS and credential hygiene.
+- [SonarQube & Semgrep Viewer](https://vscode.zovo.one/extensions/zovo-sonarqube-semgrep-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-sonarqube-semgrep-config-viewer)) - Inspect sonar-project.properties, .semgrep.yml, .snyk and codeql-config.yml offline in VS Code, Cursor and Windsurf: SAST rule matrix, exclusion blind-spots and scanner security audit.
 
 ## Security, IAM & Certificates
 
@@ -133,6 +141,8 @@ Audit AWS IAM policies, JWT/JWKS tokens, X.509 certificates, K8s RBAC, OPA Rego,
 - [OPA Rego Policy Inspector](https://vscode.zovo.one/extensions/zovo-opa-rego-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-opa-rego-viewer)) - Open *.rego Open Policy Agent, Conftest and Gatekeeper policy files in VS Code, Cursor and Windsurf: package/import/rule/function explorer, input/data reference table and static.
 - [OPA Rego & Trivy Policy View](https://vscode.zovo.one/extensions/zovo-trivy-opa-policy-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-trivy-opa-policy-viewer)) - Inspect *.rego, trivy.yaml, .trivyignore and conftest.toml offline in VS Code, Cursor and Windsurf: package and allow-deny rule breakdown, suppressed CVE expiry and severity audit, and compliance summary.
 - [Vault, Consul & Nomad Viewer](https://vscode.zovo.one/extensions/zovo-vault-consul-nomad-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-vault-consul-nomad-viewer)) - Inspect *.nomad, *.nomad.hcl, vault.hcl, consul.hcl and policy.hcl offline in VS Code, Cursor and Windsurf: Nomad job topology, Vault ACL capability matrix, Consul Connect and TLS hygiene audit.
+- [Firebase & GCP Rules Viewer](https://vscode.zovo.one/extensions/zovo-firebase-gcp-rules-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-firebase-gcp-rules-viewer)) - Inspect firestore.rules, storage.rules, firebase.json, cloudbuild.yaml and app.yaml offline in VS Code, Cursor and Windsurf: security rule matrix, Cloud Build steps and audit.
+- [Shell & Bash Security Audit](https://vscode.zovo.one/extensions/zovo-shell-security-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-shell-security-auditor)) - Inspect .sh, .bash, .zsh, .bashrc, .zshrc and Makefile shell snippets offline in VS Code, Cursor and Windsurf: injection checks, unquoted variables, strict mode and secret audit.
 
 ## Data, Databases & ML
 
@@ -182,6 +192,13 @@ Query SQLite, DuckDB, Parquet, Arrow, Postgres, MongoDB, Redis, and inspect GGUF
 - [Postgres & MySQL Config View](https://vscode.zovo.one/extensions/zovo-postgres-mysql-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-postgres-mysql-config-viewer)) - Inspect postgresql.conf, pg_hba.conf and my.cnf offline in VS Code, Cursor and Windsurf: shared_buffers, work_mem and max_connections tuning summary, pg_hba trust and 0.0.0.0/0 auth warnings, SSL and WAL/binlog checks.
 - [Redis & Kafka Config Viewer](https://vscode.zovo.one/extensions/zovo-redis-kafka-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-redis-kafka-config-viewer)) - Inspect redis.conf, sentinel.conf, server.properties and kafka.properties offline in VS Code, Cursor and Windsurf: memory and eviction summary, bind/ACL/requirepass/TLS security audit, and Kafka broker replication checks.
 - [Supabase Config & RLS Auditor](https://vscode.zovo.one/extensions/zovo-supabase-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-supabase-config-viewer)) - Open supabase/config.toml, *.supabase.toml and supabase.toml in VS Code, Cursor and Windsurf: API, DB, Auth, Storage, Realtime and Edge Functions explorer, port and schema exposure table, and static security findings, offline.
+- [BigQuery & Spark Config View](https://vscode.zovo.one/extensions/zovo-bigquery-spark-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-bigquery-spark-viewer)) - Inspect spark-defaults.conf, .bq.sql, bigquery*.json and dataproc*.yaml offline in VS Code, Cursor and Windsurf: cost guardrails, Spark tuning, PII columns and security.
+- [Cassandra CQL & Config View](https://vscode.zovo.one/extensions/zovo-cassandra-cql-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-cassandra-cql-viewer)) - Inspect .cql schemas, cassandra.yaml and scylla.yaml offline in VS Code, Cursor and Windsurf: partition keys, ALLOW FILTERING lint, batch checks and cluster TLS/auth audit.
+- [ClickHouse DDL & Config View](https://vscode.zovo.one/extensions/zovo-clickhouse-ddl-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-clickhouse-ddl-viewer)) - Inspect ClickHouse MergeTree DDL (.ch.sql), config.xml and users.xml offline in VS Code, Cursor and Windsurf: engines, ORDER BY, partitions, codecs, clusters and security audit.
+- [DynamoDB Table & GSI Viewer](https://vscode.zovo.one/extensions/zovo-dynamodb-model-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-dynamodb-model-viewer)) - Inspect AWS DynamoDB NoSQL Workbench JSON, CreateTable JSON and CloudFormation/SAM/CDK table models offline in VS Code, Cursor and Windsurf: GSIs, LSIs, TTL, billing, capacity and security hygiene.
+- [SAML 2.0 & OIDC SSO Viewer](https://vscode.zovo.one/extensions/zovo-saml-oidc-inspector/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-saml-oidc-inspector)) - Inspect SAML 2.0 XML metadata, OIDC discovery JSON and JWKS files offline in VS Code, Cursor and Windsurf: certificates, bindings, expiry dates and security findings.
+- [Snowflake & Databricks Viewer](https://vscode.zovo.one/extensions/zovo-snowflake-databricks-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-snowflake-databricks-viewer)) - Inspect databricks.yml, snowflake.yml, connections.toml and bundle.yml offline in VS Code, Cursor and Windsurf: targets, jobs, roles and credential leak audit.
+- [YAML Tree & Schema Inspector](https://vscode.zovo.one/extensions/zovo-yaml-tree-inspector/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-yaml-tree-inspector)) - Inspect multi-document .yaml and .yml files offline in VS Code, Cursor and Windsurf: key tree, anchor and alias resolver, duplicate-key detector and secret hygiene audit.
 
 ## Office, Docs & Diagrams
 
@@ -265,6 +282,26 @@ Open Word, Excel, PowerPoint, PDF, Mermaid, PlantUML, Draw.io, Visio, BPMN, medi
 - [Swift SPM & CocoaPods Viewer](https://vscode.zovo.one/extensions/zovo-swift-cocoapods-spm-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-swift-cocoapods-spm-viewer)) - Inspect Package.swift, Package.resolved, Podfile and Podfile.lock offline in VS Code, Cursor and Windsurf: SPM & CocoaPods dependency graph, platform min-version targets and pin/HTTP hygiene audit.
 - [Tailwind CSS Config Inspector](https://vscode.zovo.one/extensions/zovo-tailwind-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-tailwind-config-viewer)) - Open tailwind.config.js, .ts, .mjs and .cjs in VS Code, Cursor and Windsurf: theme colors with hex swatches, spacing, fonts, breakpoints, content globs, darkMode, plugins, safelist and static performance findings, offline.
 - [Turborepo & Nx Config Viewer](https://vscode.zovo.one/extensions/zovo-turborepo-nx-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-turborepo-nx-config-viewer)) - Inspect turbo.json, nx.json, project.json and pnpm-workspace.yaml files offline in VS Code, Cursor and Windsurf: task pipeline dependency graph, cache inputs and outputs audit, env and passThroughEnv inspector, and workspace package map.
+- [.NET csproj & sln Auditor](https://vscode.zovo.one/extensions/zovo-dotnet-csproj-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-dotnet-csproj-auditor)) - Inspect .csproj, .fsproj, .sln, Directory.Build.props, Directory.Packages.props and appsettings.json offline in VS Code, Cursor and Windsurf: packages, TFMs and secrets.
+- [Angular & Vue Config Viewer](https://vscode.zovo.one/extensions/zovo-angular-vue-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-angular-vue-config-viewer)) - Inspect angular.json, nuxt.config.ts/js, vue.config.js and quasar.config.js offline in VS Code, Cursor and Windsurf: build targets, bundle budgets, SSR modules and security audit.
+- [Angular Config & Route View](https://vscode.zovo.one/extensions/zovo-angular-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-angular-config-viewer)) - Inspect angular.json, proxy.conf.json, nx.json, ng-package.json and environment files offline in VS Code, Cursor and Windsurf: projects, build budgets, sourcemaps and security hygiene.
+- [C++ Clangd & Format Viewer](https://vscode.zovo.one/extensions/zovo-clangd-cpp-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-clangd-cpp-config-viewer)) - Inspect .clangd, .clang-format, .clang-tidy and compile_commands.json offline in VS Code, Cursor and Windsurf: tidy check categories, format style summary, flags and include paths.
+- [Clangd & vcpkg Config Viewer](https://vscode.zovo.one/extensions/zovo-clangd-vcpkg-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-clangd-vcpkg-viewer)) - Inspect .clangd, .clang-format, .clang-tidy, compile_commands.json, vcpkg.json and conanfile.txt offline in VS Code, Cursor and Windsurf: flags, rules and supply-chain audit.
+- [Dart Analysis & Build View](https://vscode.zovo.one/extensions/zovo-dart-analysis-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-dart-analysis-viewer)) - Inspect analysis_options.yaml, build.yaml, dart_test.yaml and l10n.yaml offline in VS Code, Cursor and Windsurf: strict language modes, ignored errors, lints and build checks.
+- [Deno & Bun Config Viewer](https://vscode.zovo.one/extensions/zovo-deno-bun-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-deno-bun-config-viewer)) - Inspect deno.json, deno.jsonc, jsr.json and bunfig.toml offline in VS Code, Cursor and Windsurf: tasks, import maps, JSR exports, lint/fmt rules and token hygiene audit.
+- [DotNet & CSProj Config Viewer](https://vscode.zovo.one/extensions/zovo-dotnet-csproj-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-dotnet-csproj-config-viewer)) - Inspect *.csproj, Directory.Build.props, appsettings.json, global.json and launchSettings.json offline in VS Code, Cursor and Windsurf: packages, frameworks and security audit.
+- [GoReleaser & GoLint Viewer](https://vscode.zovo.one/extensions/zovo-goreleaser-golangci-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-goreleaser-golangci-viewer)) - Inspect .goreleaser.yaml, .golangci.yml, go.work, buf.yaml and buf.gen.yaml offline in VS Code, Cursor and Windsurf: linters, build targets, CGO matrix and Protobuf breaking rules.
+- [Kotlin Detekt & ProGuard](https://vscode.zovo.one/extensions/zovo-kotlin-detekt-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-kotlin-detekt-viewer)) - Inspect detekt.yml, proguard-rules.pro, consumer-rules.pro and ktlint .editorconfig files offline in VS Code, Cursor and Windsurf: rule coverage, keep rules and security audit.
+- [LaTeX & BibTeX Inspector](https://vscode.zovo.one/extensions/zovo-latex-bibtex-inspector/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-latex-bibtex-inspector)) - Inspect .tex, .bib and .sty files offline in VS Code, Cursor and Windsurf: section outline, citations, labels, duplicate BibTeX keys, missing DOIs and shell-escape checks.
+- [PHPUnit & PHPStan Auditor](https://vscode.zovo.one/extensions/zovo-phpunit-phpstan-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-phpunit-phpstan-viewer)) - Inspect phpunit.xml, phpstan.neon, psalm.xml and php.ini offline in VS Code, Cursor and Windsurf: test suites, static-analysis levels, ignore patterns and security hygiene.
+- [PowerShell & PSD1 Auditor](https://vscode.zovo.one/extensions/zovo-powershell-script-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-powershell-script-auditor)) - Inspect .ps1, .psm1 and .psd1 PowerShell scripts and module manifests offline in VS Code, Cursor and Windsurf: Invoke-Expression, encoded commands, bypass flags and secret audit.
+- [Pyright & Mypy Config Auditor](https://vscode.zovo.one/extensions/zovo-pyright-mypy-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-pyright-mypy-auditor)) - Inspect pyrightconfig.json, pyrefly.toml and mypy.ini files offline in VS Code, Cursor and Windsurf: strictness mode, disabled rules, module overrides and hygiene.
+- [Python Lock & Env Auditor](https://vscode.zovo.one/extensions/zovo-python-lockfile-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-python-lockfile-auditor)) - Inspect uv.lock, poetry.lock, Pipfile.lock, requirements.txt, pyproject.toml and environment.yml offline in VS Code, Cursor and Windsurf: dependency tree, hash pins and supply-chain checks.
+- [Rust Cargo Deny & Config View](https://vscode.zovo.one/extensions/zovo-rust-deny-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-rust-deny-config-viewer)) - Inspect deny.toml, rust-toolchain.toml, clippy.toml, Cross.toml and .cargo/config.toml offline in VS Code, Cursor and Windsurf: license policies, crate bans, toolchains and hygiene audit.
+- [Salesforce SFDX Config Audit](https://vscode.zovo.one/extensions/zovo-salesforce-sfdx-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-salesforce-sfdx-auditor)) - Inspect sfdx-project.json, package.xml, PermissionSet and Profile XML files offline in VS Code, Cursor and Windsurf: API versions, ModifyAllData and hygiene.
+- [Stylelint & PostCSS Auditor](https://vscode.zovo.one/extensions/zovo-stylelint-postcss-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-stylelint-postcss-auditor)) - Inspect .stylelintrc, stylelint.config and postcss.config files offline in VS Code, Cursor and Windsurf: rules, deprecated checks, plugin order and hygiene.
+- [Tauri & Electron Config View](https://vscode.zovo.one/extensions/zovo-tauri-electron-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-tauri-electron-config-viewer)) - Inspect tauri.conf.json, electron-builder.yml, electron-builder.json, forge.config.js and capacitor.config.json offline in VS Code, Cursor and Windsurf: CSP, allowlist, signing and bundle targets.
+- [Vue & Nuxt Config Inspector](https://vscode.zovo.one/extensions/zovo-vue-nuxt-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-vue-nuxt-config-viewer)) - Inspect Nuxt, Vite and Vue config files offline in VS Code, Cursor and Windsurf: modules, Nitro route rules, runtimeConfig secrets, SSR settings and security hygiene.
 
 ## Finance, Healthcare & Embedded
 
@@ -301,6 +338,7 @@ Decode FIX, SWIFT MT, ISO 20022, ACH, XBRL, HL7, DICOM, FASTQ, CAN DBC, VCD wave
 - [ISO 20022 Payment Viewer](https://vscode.zovo.one/extensions/zovo-iso20022-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-iso20022-viewer)) - Open ISO 20022 banking XML files (.iso20022, .pain001, .camt053, .pacs008, .sepa) in VS Code, Cursor and Windsurf: headers, payments, IBAN checks and control totals, locally.
 - [SWIFT FIN MT Banking Viewer](https://vscode.zovo.one/extensions/zovo-swift-mt-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-swift-mt-viewer)) - Open SWIFT FIN MT files (.mt, .mt103, .mt940, .mt942, .fin, .sta) in VS Code, Cursor and Windsurf: block tree, tag decoder, statement entries and balance checks, read locally.
 - [HL7 v2 Message Viewer](https://vscode.zovo.one/extensions/zovo-hl7-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-hl7-viewer)) - Open HL7 v2 healthcare message files (.hl7) in VS Code, Cursor and Windsurf: MSH, PID, OBR and OBX segments decoded locally with zero PHI upload.
+- [R, renv & Shiny Config View](https://vscode.zovo.one/extensions/zovo-r-renv-shiny-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-r-renv-shiny-auditor)) - Inspect renv.lock, .Renviron, .Rprofile and _shiny.yml files offline in VS Code, Cursor and Windsurf: package hashes, CRAN repos, secret leaks and Shiny hygiene.
 
 ## Zero-Cloud Browser Tools
 
@@ -358,10 +396,24 @@ Need to inspect a file without installing an editor extension? Use the 50 offlin
 - [Offline SOC2 / HIPAA PII & Secret Redactor](https://vscode.zovo.one/tools/pii-secret-redactor/) - Free offline SOC2 and HIPAA PII and secret redactor. Strip SSNs, credit cards, emails, phone numbers, IPs, and cloud tokens from logs locally with zero bytes uploaded.
 - [Offline SARIF 2.1.0 Security Scan Report Viewer & Filter](https://vscode.zovo.one/tools/sarif-security-report-viewer/) - Free offline SARIF 2.1.0 security report viewer and filter. Triage CodeQL, Semgrep, and Trivy findings by level and export clean CSV or Markdown with zero uploads.
 
+- [Offline SVG Minifier, ViewBox Inspector & CSS Data URI Encoder](https://vscode.zovo.one/tools/svg-optimizer-data-uri/) - Minify SVG markup, inspect viewBox and element counts, flag inline script risks, and generate CSS Data URIs locally.
+- [Offline JSONPath & Dot-Path Query Evaluator](https://vscode.zovo.one/tools/jsonpath-offline-evaluator/) - Evaluate JSONPath expressions ($.store.book[*].author, $..price, filters, slices) against JSON payloads locally.
+- [Offline Kubernetes CPU/Memory Requests, Limits & Pod Density Calculator](https://vscode.zovo.one/tools/k8s-resource-limits-calculator/) - Calculate Kubernetes QoS class, pods per node, cluster node count, and OOMKill risks, then copy container resources YAML locally.
+- [Offline CSS clamp() Fluid Typography & Spacing Calculator](https://vscode.zovo.one/tools/css-clamp-fluid-typography/) - Generate accessible CSS clamp() fluid typography and spacing rules, check WCAG zoom safety, and preview sizes across viewports locally.
+- [Offline SQL CREATE TABLE DDL to Mermaid ERD Generator](https://vscode.zovo.one/tools/sql-ddl-mermaid-erd/) - Convert PostgreSQL, MySQL, or SQLite CREATE TABLE statements into Mermaid erDiagram syntax and audit primary keys locally.
+- [Offline JSON to Go Struct, Rust Serde & Python Pydantic Generator](https://vscode.zovo.one/tools/json-to-go-rust-pydantic/) - Generate typed Go structs, Rust serde structs, or Python Pydantic v2 models from any JSON payload locally in your browser.
+- [Offline HTTP Cache-Control, CDN TTL & Compression Header Builder](https://vscode.zovo.one/tools/http-cache-control-builder/) - Build HTTP Cache-Control and CDN-Cache-Control headers, catch conflicting directives, and export Nginx, Caddy, or Cloudflare snippets locally.
+- [Offline Unicode Codepoint, UTF-8 Bytes & Escape Inspector](https://vscode.zovo.one/tools/unicode-utf8-escape-inspector/) - Inspect Unicode codepoints, UTF-8 hex bytes, hidden zero-width or bidi spoofing characters, and JS/CSS/HTML escapes locally.
+- [Offline SAML 2.0 XML & OIDC Discovery Inspector](https://vscode.zovo.one/tools/saml-oidc-inspector/) - Decode Base64 SAML 2.0 XML assertions and audit OIDC Discovery JSON for SHA-1 signatures, missing PKCE, and expiry locally.
+- [Offline Jupyter .ipynb Cell & Secret Scanner](https://vscode.zovo.one/tools/ipynb-notebook-secret-scanner/) - Scan Jupyter .ipynb notebooks for leaked API keys in code cells and outputs, check execution order, and strip outputs locally.
+- [Offline Shell & Bash Script Security & Secret Auditor](https://vscode.zovo.one/tools/shell-bash-security-auditor/) - Audit Bash and POSIX shell scripts for curl-to-shell pipes, eval injection, unquoted rm -rf, missing strict mode, and hardcoded secrets locally.
+- [Offline Postman & Bruno API Collection Secret & Auth Inspector](https://vscode.zovo.one/tools/postman-bruno-collection-inspector/) - Inspect Postman v2.1 JSON and Bruno .bru collections for hardcoded Bearer tokens, API keys, plaintext HTTP endpoints, and export redacted output locally.
+- [Offline Multi-Document YAML Tree & Duplicate-Key Validator](https://vscode.zovo.one/tools/yaml-multidoc-tree-validator/) - Parse multi-document YAML streams (---), catch silent duplicate keys, tab indentation errors, and YAML 1.1 boolean traps, and inspect the key tree locally.
+
 Additional hubs:
 - Install on Cursor, Windsurf, VSCodium, Trae, Antigravity, and Kiro: [https://vscode.zovo.one/open-vsx/](https://vscode.zovo.one/open-vsx/)
 - Zero-cloud deployment and offline `.vsix` install guide for teams (Team of 5 for $59 once): [https://vscode.zovo.one/enterprise/](https://vscode.zovo.one/enterprise/)
-- Browse all 50 offline browser tools: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
+- Browse all 63 offline browser tools: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
 - Read 65 offline format guides and troubleshooting references: [https://vscode.zovo.one/guides/](https://vscode.zovo.one/guides/)
 - Compare offline viewers side by side (55 comparisons): [https://vscode.zovo.one/compare/](https://vscode.zovo.one/compare/)
 
@@ -383,7 +435,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 246 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
+Browse all 284 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
 
 ## License
 
