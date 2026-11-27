@@ -1,12 +1,12 @@
 # Awesome Offline VS Code & Cursor Tools
 
-A curated directory of **192 zero-cloud, offline extensions and 24 browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (182k+ downloads).
+A curated directory of **200 zero-cloud, offline extensions and 24 browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (185k+ downloads).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in.
 
 ## Quick Links
 
-- **Full Extension Catalog (192 extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
+- **Full Extension Catalog (200 extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
 - **Zero-Cloud Browser Tools (24 client-side tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
 - **Offline Workflow Guides:** [vscode.zovo.one/guides](https://vscode.zovo.one/guides/)
 - **Extension Comparisons:** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
@@ -14,11 +14,11 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 
 ## Contents
 
-- [AI-IDE & MCP](#ai-ide--mcp) (7)
+- [AI-IDE & MCP](#ai-ide--mcp) (8)
 - [DevOps, Cloud & IaC](#devops-cloud--iac) (42)
 - [Security, IAM & Certificates](#security-iam--certificates) (17)
-- [Data, Databases & ML](#data-databases--ml) (37)
-- [Office, Docs & Diagrams](#office-docs--diagrams) (58)
+- [Data, Databases & ML](#data-databases--ml) (39)
+- [Office, Docs & Diagrams](#office-docs--diagrams) (63)
 - [Finance, Healthcare & Embedded](#finance-healthcare--embedded) (31)
 - [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (24)
 - [Installation](#installation)
@@ -35,6 +35,7 @@ Inspect MCP configs, AI rules, Claude hooks, agent histories, and local usage wi
 - [MCP Config & Secret Inspector](https://vscode.zovo.one/extensions/zovo-mcp-inspector/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-mcp-inspector)) - Open .mcp.json, mcp.json and claude_desktop_config.json in VS Code, Cursor and Windsurf: server table, secret masking, leak detection and validation, locally.
 - [AI Rules & CLAUDE.md Inspector](https://vscode.zovo.one/extensions/zovo-cursor-rules-inspector/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-cursor-rules-inspector)) - Open .cursorrules, .mdc, CLAUDE.md, AGENTS.md and copilot-instructions.md in VS Code, Cursor and Windsurf: sections, globs, token budget, conflicts and secret checks, locally.
 - [Claude Config & Hooks Viewer](https://vscode.zovo.one/extensions/zovo-claude-hooks-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-claude-hooks-viewer)) - Open Claude Code settings.json files in VS Code, Cursor and Windsurf: allow and deny rules, PreToolUse and PostToolUse hooks, masked env vars and safety checks, offline.
+- [Copilot & AI Prompt Inspector](https://vscode.zovo.one/extensions/zovo-copilot-instructions-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-copilot-instructions-viewer)) - Open copilot-instructions.md, *.instructions.md, *.prompt.md and .windsurfrules files in VS Code, Cursor and Windsurf: frontmatter applyTo globs, section and rule breakdown, token budget, conflicting directives and secret or prompt-injection warnings, offline.
 
 ## DevOps, Cloud & IaC
 
@@ -146,6 +147,8 @@ Query SQLite, DuckDB, Parquet, Arrow, Postgres, MongoDB, Redis, and inspect GGUF
 - [Apache ORC File Viewer](https://vscode.zovo.one/extensions/zovo-orc-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-orc-viewer)) - Open Apache ORC binary files (.orc) in VS Code, Cursor and Windsurf: protobuf postscript/footer reader, nested schema tree, stripe offsets and column stats, offline.
 - [FlatBuffers Schema Inspector](https://vscode.zovo.one/extensions/zovo-flatbuffers-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-flatbuffers-viewer)) - Open *.fbs FlatBuffers schema files in VS Code, Cursor and Windsurf: namespace, include, table, struct, enum, union and rpc_service explorer, field ID and default-value table, root_type summary and static compatibility findings, offline.
 - [Apache Thrift IDL Inspector](https://vscode.zovo.one/extensions/zovo-thrift-idl-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-thrift-idl-viewer)) - Open *.thrift Apache Thrift IDL files in VS Code, Cursor and Windsurf: namespace, include, service, method, struct, union, enum and exception explorer, field-ID and required/optional breakdown and static compatibility findings, offline.
+- [PostgreSQL Dump & Schema View](https://vscode.zovo.one/extensions/zovo-postgres-schema-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-postgres-schema-viewer)) - Open schema.sql, pg_dump.sql, *.pg.sql, *.psql and migrations/*.sql PostgreSQL files in VS Code, Cursor and Windsurf: CREATE TABLE, INDEX, VIEW, TRIGGER and RLS POLICY explorer, foreign-key relationships, column constraints and migration findings, offline.
+- [Prisma Schema & ERD Inspector](https://vscode.zovo.one/extensions/zovo-prisma-schema-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-prisma-schema-viewer)) - Open schema.prisma and *.prisma files in VS Code, Cursor and Windsurf: datasource, generator, model and enum explorer, relation table, index and unique constraint viewer and static schema findings, offline.
 
 ## Office, Docs & Diagrams
 
@@ -209,6 +212,11 @@ Open Word, Excel, PowerPoint, PDF, Mermaid, PlantUML, Draw.io, Visio, BPMN, medi
 - [HWP Viewer & HWPX Reader](https://vscode.zovo.one/extensions/zovo-hwp-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-hwp-viewer)) - HWP viewer and HWPX reader for VS Code: open Hangul .hwp (HWP 5.0) and .hwpx documents read-only, with paragraphs, fonts, bold and italic, tables, images and page breaks.
 - [MSG Viewer for Outlook Email](https://vscode.zovo.one/extensions/zovo-msg-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-msg-viewer)) - MSG viewer for Outlook email in VS Code: open .msg files read-only with From, To, Cc, Date, Subject and all headers, the body as safe HTML (scripts and remote images blocked), the.
 - [SCC Caption Viewer](https://vscode.zovo.one/extensions/zovo-scc-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-scc-viewer)) - Open Scenarist .scc closed caption files in VS Code: decoded captions with timecodes and styles, read locally with nothing to install.
+- [TSConfig & ESLint Inspector](https://vscode.zovo.one/extensions/zovo-eslint-tsconfig-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-eslint-tsconfig-viewer)) - Open tsconfig.json, tsconfig.*.json, jsconfig.json, .eslintrc.json and .eslintrc files in VS Code, Cursor and Windsurf: compilerOptions, extends, paths, rules and plugins explorer, strictness scorecard and static findings, offline.
+- [Jest & Vitest Config Inspector](https://vscode.zovo.one/extensions/zovo-vitest-jest-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-vitest-jest-config-viewer)) - Open jest.config.json, jest.config.js, jest.config.ts, vitest.config.ts, vitest.config.js and vitest.config.mts files in VS Code, Cursor and Windsurf: test environment, coverage thresholds, moduleNameMapper aliases, setupFiles, transforms, workspace projects and static config findings, offline.
+- [Vite & Webpack Bundle Auditor](https://vscode.zovo.one/extensions/zovo-webpack-vite-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-webpack-vite-config-viewer)) - Open vite.config.ts, vite.config.js, vite.config.mts, webpack.config.js and webpack.config.ts files in VS Code, Cursor and Windsurf: entry points, plugins, resolve aliases, devServer proxy routes, build targets, sourcemaps, chunking and static bundle findings, offline.
+- [PyProject & Ruff Config View](https://vscode.zovo.one/extensions/zovo-pyproject-poetry-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-pyproject-poetry-viewer)) - Open pyproject.toml, ruff.toml and .ruff.toml files in VS Code, Cursor and Windsurf: project, Poetry and uv dependencies, optional groups, Ruff, Mypy and Pytest settings, build-system and script entrypoints and static findings, offline.
+- [Cargo.toml & Workspace Viewer](https://vscode.zovo.one/extensions/zovo-cargo-toml-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-cargo-toml-viewer)) - Open Cargo.toml and Cargo.lock files in VS Code, Cursor and Windsurf: package and workspace members, dependencies, dev-dependencies, build-dependencies, features graph, release profile settings and static findings, offline.
 
 ## Finance, Healthcare & Embedded
 
@@ -298,7 +306,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 192 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
+Browse all 200 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
 
 ## License
 
