@@ -1,13 +1,13 @@
 # Awesome Offline VS Code & Cursor Tools
 
-A curated directory of **200 zero-cloud, offline extensions and 24 browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (185k+ downloads).
+A curated directory of **210 zero-cloud, offline Open VSX extensions and 24+ browser micro-tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (188,000+ downloads).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in.
 
 ## Quick Links
 
-- **Full Extension Catalog (200 extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
-- **Zero-Cloud Browser Tools (24 client-side tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
+- **Full Extension Catalog (210 Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
+- **Zero-Cloud Browser Micro-Tools (24+ client-side tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
 - **Offline Workflow Guides:** [vscode.zovo.one/guides](https://vscode.zovo.one/guides/)
 - **Extension Comparisons:** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
 - **Open VSX Registry (Cursor, Windsurf, VSCodium):** [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo)
@@ -15,7 +15,7 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 ## Contents
 
 - [AI-IDE & MCP](#ai-ide--mcp) (8)
-- [DevOps, Cloud & IaC](#devops-cloud--iac) (42)
+- [DevOps, Cloud & IaC](#devops-cloud--iac) (46)
 - [Security, IAM & Certificates](#security-iam--certificates) (17)
 - [Data, Databases & ML](#data-databases--ml) (39)
 - [Office, Docs & Diagrams](#office-docs--diagrams) (63)
@@ -83,6 +83,10 @@ Visualize Kubernetes manifests, Terraform HCL/state, CI/CD pipelines, reverse pr
 - [Packer HCL & Template Viewer](https://vscode.zovo.one/extensions/zovo-packer-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-packer-viewer)) - Open Packer *.pkr.hcl, *.pkrvars.hcl and *.pkr.json templates in VS Code, Cursor and Windsurf: sources, builds, provisioners, plugin versions and static security checks, offline.
 - [Pulumi Stack & Policy Viewer](https://vscode.zovo.one/extensions/zovo-pulumi-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-pulumi-viewer)) - Open Pulumi.yaml, Pulumi.yml and Pulumi.*.yaml stack files in VS Code, Cursor and Windsurf: project/runtime metadata, masked secure config values and static secret-hygiene.
 - [Traefik Route & TLS Viewer](https://vscode.zovo.one/extensions/zovo-traefik-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-traefik-config-viewer)) - Open traefik.yml, traefik.yaml, traefik.toml and *.traefik.yml files in VS Code, Cursor and Windsurf: entryPoints, HTTP/TCP routers, middlewares, services, TLS certResolvers and.
+- [CODEOWNERS & .gitignore Audit](https://vscode.zovo.one/extensions/zovo-codeowners-gitignore-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-codeowners-gitignore-viewer)) - Inspect CODEOWNERS, .gitignore, .dockerignore, .cursorignore and .npmignore offline in VS Code: pattern and owner rule table, negation and shadowed-rule precedence checker, team-handle coverage breakdown, and static security findings.
+- [Go.mod & Dependency Inspector](https://vscode.zovo.one/extensions/zovo-go-mod-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-go-mod-viewer)) - Inspect go.mod, go.work and *.go.mod files offline in VS Code: module header, Go version and toolchain, direct and indirect requires, replace, exclude and retract directives, and static findings.
+- [Maven & Gradle Build Auditor](https://vscode.zovo.one/extensions/zovo-maven-gradle-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-maven-gradle-viewer)) - Inspect pom.xml, build.gradle, build.gradle.kts and libs.versions.toml offline in VS Code: dependency, plugin, repository and module explorer, Java version and scope matrix, and static findings.
+- [package.json & Lockfile Audit](https://vscode.zovo.one/extensions/zovo-package-json-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-package-json-auditor)) - Inspect package.json, pnpm-workspace.yaml, .npmrc and *.pkg.json offline in VS Code: scripts, dependencies, devDependencies, peerDependencies, overrides, workspaces, exports and supply-chain findings.
 
 ## Security, IAM & Certificates
 
@@ -256,7 +260,7 @@ Decode FIX, SWIFT MT, ISO 20022, ACH, XBRL, HL7, DICOM, FASTQ, CAN DBC, VCD wave
 
 ## Zero-Cloud Browser Tools
 
-Need to inspect a file without installing an editor extension? Use the 24 client-side browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/). All parsing runs locally in your browser with zero server uploads.
+Need to inspect a file without installing an editor extension? Use the 24+ zero-cloud client-side browser micro-tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/). All parsing runs locally in your browser with zero server uploads.
 
 - [Offline JWT & JWKS Decoder](https://vscode.zovo.one/tools/jwt-decoder/) - Decode JWT headers, payloads, expiry times, alg:none warnings, and JWKS keys locally in your browser.
 - [Offline Cron Expression Explainer & Next-10 Calculator](https://vscode.zovo.one/tools/cron-explainer/) - Translate 5-field cron schedules into plain English and calculate the next 10 UTC run times locally.
@@ -284,7 +288,7 @@ Need to inspect a file without installing an editor extension? Use the 24 client
 - [Offline Prometheus & Alertmanager YAML Rule Auditor](https://vscode.zovo.one/tools/prometheus-alert-auditor/) - Audit Prometheus alerting rules and Alertmanager YAML for missing for: durations, missing severity or runbook_url, PromQL range errors, and hardcoded webhook tokens.
 
 Additional hubs:
-- Browse all 24 browser utilities: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
+- Browse all 24+ zero-cloud browser micro-tools: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
 - Read offline format guides and troubleshooting references: [https://vscode.zovo.one/guides/](https://vscode.zovo.one/guides/)
 - Compare offline viewers side by side: [https://vscode.zovo.one/compare/](https://vscode.zovo.one/compare/)
 
@@ -306,7 +310,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 200 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
+Browse all 210 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
 
 ## License
 
