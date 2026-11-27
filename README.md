@@ -1,15 +1,15 @@
 # Awesome Offline VS Code & Cursor Tools
 
-A curated directory of **210 zero-cloud, offline Open VSX extensions and 24+ browser micro-tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (188,000+ downloads).
+A curated directory of **246 zero-cloud, offline Open VSX extensions and 40 offline browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (194,000+ downloads).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in.
 
 ## Quick Links
 
-- **Full Extension Catalog (210 Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
-- **Zero-Cloud Browser Micro-Tools (24+ client-side tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
-- **Offline Workflow Guides:** [vscode.zovo.one/guides](https://vscode.zovo.one/guides/)
-- **Extension Comparisons:** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
+- **Full Extension Catalog (246 Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
+- **Zero-Cloud Browser Micro-Tools (40 offline browser tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
+- **Offline Workflow Guides (55 guides):** [vscode.zovo.one/guides](https://vscode.zovo.one/guides/)
+- **Extension Comparisons (45 comparisons):** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
 - **Open VSX Registry (Cursor, Windsurf, VSCodium):** [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo)
 
 ## Contents
@@ -20,7 +20,7 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 - [Data, Databases & ML](#data-databases--ml) (39)
 - [Office, Docs & Diagrams](#office-docs--diagrams) (63)
 - [Finance, Healthcare & Embedded](#finance-healthcare--embedded) (31)
-- [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (24)
+- [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (40)
 - [Installation](#installation)
 - [License](#license)
 
@@ -260,7 +260,7 @@ Decode FIX, SWIFT MT, ISO 20022, ACH, XBRL, HL7, DICOM, FASTQ, CAN DBC, VCD wave
 
 ## Zero-Cloud Browser Tools
 
-Need to inspect a file without installing an editor extension? Use the 24+ zero-cloud client-side browser micro-tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/). All parsing runs locally in your browser with zero server uploads.
+Need to inspect a file without installing an editor extension? Use the 40 offline browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/). All parsing runs locally in your browser with zero server uploads.
 
 - [Offline JWT & JWKS Decoder](https://vscode.zovo.one/tools/jwt-decoder/) - Decode JWT headers, payloads, expiry times, alg:none warnings, and JWKS keys locally in your browser.
 - [Offline Cron Expression Explainer & Next-10 Calculator](https://vscode.zovo.one/tools/cron-explainer/) - Translate 5-field cron schedules into plain English and calculate the next 10 UTC run times locally.
@@ -286,11 +286,27 @@ Need to inspect a file without installing an editor extension? Use the 24+ zero-
 - [Offline GraphQL SDL Type, Query & Deprecation Inspector](https://vscode.zovo.one/tools/graphql-schema-auditor/) - Parse GraphQL SDL files to inventory types, root Query and Mutation fields, @deprecated directives, and unbounded list fields locally.
 - [Offline SSH Config Host, ProxyJump & Security Auditor](https://vscode.zovo.one/tools/ssh-config-auditor/) - Audit ~/.ssh/config Host blocks, ProxyJump chains, ForwardAgent exposure, StrictHostKeyChecking settings, and weak ciphers locally.
 - [Offline Prometheus & Alertmanager YAML Rule Auditor](https://vscode.zovo.one/tools/prometheus-alert-auditor/) - Audit Prometheus alerting rules and Alertmanager YAML for missing for: durations, missing severity or runbook_url, PromQL range errors, and hardcoded webhook tokens.
+- [Offline Chmod Permissions Calculator & Symbolic Converter](https://vscode.zovo.one/tools/chmod-permissions-calculator/) - Build safe Unix chmod commands with octal-to-symbolic conversion for owner, group, other, and special bits locally.
+- [Offline Color Converter (HEX / RGB / HSL / Tailwind)](https://vscode.zovo.one/tools/color-tailwind-converter/) - Convert HEX, RGB, HSL, and Tailwind CSS shades with a WCAG 2.1 AA/AAA contrast checker in your browser.
+- [Offline .gitignore & CODEOWNERS Glob Pattern Tester](https://vscode.zovo.one/tools/gitignore-pattern-tester/) - Trace which .gitignore or CODEOWNERS rule matches each path and catch missing .env or key exclusions locally.
+- [Offline cURL to Fetch, Python Requests & Axios Converter](https://vscode.zovo.one/tools/http-curl-fetch-converter/) - Convert cURL commands to JavaScript fetch, Axios, and Python requests with headers, JSON bodies, and cookies locally.
+- [Offline HTTP Status Codes & Security Headers Inspector](https://vscode.zovo.one/tools/http-headers-status-inspector/) - Audit CSP, HSTS, Referrer-Policy, Permissions-Policy, Set-Cookie flags, and HTTP status codes locally.
+- [Offline IPv4 CIDR Subnet Mask, Range & Broadcast Calculator](https://vscode.zovo.one/tools/ipv4-cidr-subnet-calculator/) - Compute network and broadcast addresses, subnet masks, usable host counts, and CIDR membership locally.
+- [Offline JSON to JSON Schema & TypeScript Interface Generator](https://vscode.zovo.one/tools/json-schema-generator/) - Generate JSON Schema (Draft 2020-12) and TypeScript interfaces from JSON samples locally.
+- [Offline JSON & Text Side-by-Side Diff Checker](https://vscode.zovo.one/tools/json-text-diff/) - Compare JSON semantically by path or diff plain text side by side and export unified diffs locally.
+- [Offline Markdown to HTML & Table Live Preview](https://vscode.zovo.one/tools/markdown-table-preview/) - Convert Markdown to HTML and preview GFM tables, headings, lists, and code blocks locally.
+- [Offline SemVer Version Comparator & npm/Cargo Range Tester](https://vscode.zovo.one/tools/semver-range-checker/) - Evaluate SemVer 2.0.0 caret, tilde, wildcard, and compound version ranges locally.
+- [Offline SHA-256 / SHA-384 / SHA-512 & HMAC WebCrypto Hasher](https://vscode.zovo.one/tools/sha256-hmac-offline-hasher/) - Generate SHA-256, SHA-384, SHA-512, HMAC, and SRI integrity hashes using browser WebCrypto locally.
+- [Offline Systemd .service & .timer Unit Hardening Auditor](https://vscode.zovo.one/tools/systemd-unit-validator/) - Validate systemd units and audit User=, NoNewPrivileges, ProtectSystem, PrivateTmp, and Restart policies locally.
+- [Offline TOML <-> JSON Converter & Cargo/pyproject Validator](https://vscode.zovo.one/tools/toml-json-converter/) - Convert TOML to JSON and validate Cargo.toml, pyproject.toml, and wrangler.toml locally.
+- [Offline Unix Timestamp, ISO-8601 & Epoch Converter](https://vscode.zovo.one/tools/unix-timestamp-converter/) - Decode Unix epoch seconds, milliseconds, and batch log timestamps to UTC and local ISO-8601 locally.
+- [Offline UUID v4, ULID & NanoID Bulk Generator](https://vscode.zovo.one/tools/uuid-ulid-nanoid-generator/) - Generate up to 500 UUID v4, ULID, and NanoID values via WebCrypto and decode ULID timestamps locally.
+- [Offline XML Formatter, Minifier & XPath Evaluator](https://vscode.zovo.one/tools/xml-formatter-xpath/) - Format and minify XML, inspect element trees, and evaluate XPath queries locally.
 
 Additional hubs:
-- Browse all 24+ zero-cloud browser micro-tools: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
-- Read offline format guides and troubleshooting references: [https://vscode.zovo.one/guides/](https://vscode.zovo.one/guides/)
-- Compare offline viewers side by side: [https://vscode.zovo.one/compare/](https://vscode.zovo.one/compare/)
+- Browse all 40 offline browser tools: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
+- Read 55 offline format guides and troubleshooting references: [https://vscode.zovo.one/guides/](https://vscode.zovo.one/guides/)
+- Compare offline viewers side by side (45 comparisons): [https://vscode.zovo.one/compare/](https://vscode.zovo.one/compare/)
 
 ## Installation
 
@@ -310,7 +326,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 210 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
+Browse all 246 packages on [Open VSX](https://open-vsx.org/namespace/zovo) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
 
 ## License
 
