@@ -1,6 +1,6 @@
 # Awesome Offline VS Code & Cursor Tools
 
-A curated directory of **284 zero-cloud, offline Open VSX extensions and 63 offline browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (200,000+ downloads).
+A curated directory of **284 zero-cloud, offline Open VSX extensions and 63 offline browser tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, and **Open VSX** (205,000+ combined reach).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in.
 
@@ -384,7 +384,6 @@ Need to inspect a file without installing an editor extension? Use the 50 offlin
 - [Offline Unix Timestamp, ISO-8601 & Epoch Converter](https://vscode.zovo.one/tools/unix-timestamp-converter/) - Decode Unix epoch seconds, milliseconds, and batch log timestamps to UTC and local ISO-8601 locally.
 - [Offline UUID v4, ULID & NanoID Bulk Generator](https://vscode.zovo.one/tools/uuid-ulid-nanoid-generator/) - Generate up to 500 UUID v4, ULID, and NanoID values via WebCrypto and decode ULID timestamps locally.
 - [Offline XML Formatter, Minifier & XPath Evaluator](https://vscode.zovo.one/tools/xml-formatter-xpath/) - Format and minify XML, inspect element trees, and evaluate XPath queries locally.
-
 - [Offline Claude Hooks, CLAUDE.md & Windsurf Rules Validator](https://vscode.zovo.one/tools/claude-windsurf-rules-validator/) - Free offline validator for Claude Code hooks (.claude/settings.json), CLAUDE.md, and .windsurfrules. Flag risky shell hooks, missing matchers, token bloat, and leaked keys locally.
 - [Offline CORS & Content-Security-Policy (CSP) Header Builder](https://vscode.zovo.one/tools/cors-csp-header-builder/) - Free offline CORS and Content-Security-Policy header builder and security grader. Export ready-to-paste Nginx, Caddy, and HTTP headers with zero server uploads.
 - [Offline Cursor .cursorrules & .mdc Rules Linter](https://vscode.zovo.one/tools/cursor-rules-linter/) - Free offline Cursor .cursorrules and .mdc linter. Check YAML frontmatter fields, glob syntax, alwaysApply bloat, token counts, and leaked secrets locally in your browser.
@@ -395,7 +394,6 @@ Need to inspect a file without installing an editor extension? Use the 50 offlin
 - [Offline OPA Rego Policy Structure & Risk Auditor](https://vscode.zovo.one/tools/opa-rego-policy-auditor/) - Free offline OPA Rego policy auditor. Inspect package names, imports, fail-open default allow rules, and unsafe builtins directly in your browser with zero uploads.
 - [Offline SOC2 / HIPAA PII & Secret Redactor](https://vscode.zovo.one/tools/pii-secret-redactor/) - Free offline SOC2 and HIPAA PII and secret redactor. Strip SSNs, credit cards, emails, phone numbers, IPs, and cloud tokens from logs locally with zero bytes uploaded.
 - [Offline SARIF 2.1.0 Security Scan Report Viewer & Filter](https://vscode.zovo.one/tools/sarif-security-report-viewer/) - Free offline SARIF 2.1.0 security report viewer and filter. Triage CodeQL, Semgrep, and Trivy findings by level and export clean CSV or Markdown with zero uploads.
-
 - [Offline SVG Minifier, ViewBox Inspector & CSS Data URI Encoder](https://vscode.zovo.one/tools/svg-optimizer-data-uri/) - Minify SVG markup, inspect viewBox and element counts, flag inline script risks, and generate CSS Data URIs locally.
 - [Offline JSONPath & Dot-Path Query Evaluator](https://vscode.zovo.one/tools/jsonpath-offline-evaluator/) - Evaluate JSONPath expressions ($.store.book[*].author, $..price, filters, slices) against JSON payloads locally.
 - [Offline Kubernetes CPU/Memory Requests, Limits & Pod Density Calculator](https://vscode.zovo.one/tools/k8s-resource-limits-calculator/) - Calculate Kubernetes QoS class, pods per node, cluster node count, and OOMKill risks, then copy container resources YAML locally.
