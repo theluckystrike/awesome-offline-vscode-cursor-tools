@@ -1,6 +1,6 @@
 # Awesome Offline VS Code & Cursor Tools
 
-A curated directory of **324+ offline zero-cloud Open VSX extensions and 80 free offline browser micro-tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, **Trae**, and **Open VSX** (**207,000+ Open VSX downloads**, **218,000+ combined reach**).
+A curated directory of **356 live Open VSX extensions and 80 free offline browser micro-tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, **Trae**, and **Open VSX** (**214,900+ Open VSX downloads**, **226,000+ combined reach**).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in.
 
@@ -9,18 +9,18 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 - **Open VSX Hub (Cursor, Windsurf, VSCodium, Trae, Antigravity, Kiro):** [vscode.zovo.one/open-vsx](https://vscode.zovo.one/open-vsx/)
 - **AI-IDE Hubs (4 dedicated guides):** [Cursor](https://vscode.zovo.one/cursor/) | [Windsurf](https://vscode.zovo.one/windsurf/) | [VSCodium](https://vscode.zovo.one/vscodium/) | [Trae](https://vscode.zovo.one/trae/)
 - **Enterprise & Security-First Teams (Zero-Cloud, Team of 5 for $59 once):** [vscode.zovo.one/enterprise](https://vscode.zovo.one/enterprise/)
-- **Full Extension Catalog (324+ offline zero-cloud Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
+- **Full Extension Catalog (356 live Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
 - **Zero-Cloud Browser Tools (80 free offline browser micro-tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
 - **Team & Enterprise Offline Guides (100 guides):** [vscode.zovo.one/guides](https://vscode.zovo.one/guides/)
 - **Extension Comparisons (80 comparisons):** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
-- **Open VSX Registry (207,000+ downloads):** [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo)
+- **Open VSX Registry (214,900+ downloads):** [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo)
 
 ## Contents
 
 - [AI-IDE & MCP](#ai-ide--mcp) (14)
-- [DevOps, Cloud & IaC](#devops-cloud--iac) (89)
-- [Security, IAM & Certificates](#security-iam--certificates) (24)
-- [Data, Databases & ML](#data-databases--ml) (54)
+- [DevOps, Cloud & IaC](#devops-cloud--iac) (117)
+- [Security, IAM & Certificates](#security-iam--certificates) (27)
+- [Data, Databases & ML](#data-databases--ml) (55)
 - [Office, Docs & Diagrams](#office-docs--diagrams) (111)
 - [Finance, Healthcare & Embedded](#finance-healthcare--embedded) (32)
 - [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (80)
@@ -119,7 +119,6 @@ Visualize Kubernetes manifests, Terraform HCL/state, CI/CD pipelines, reverse pr
 - [Postman & Bruno Collection](https://vscode.zovo.one/extensions/zovo-postman-bruno-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-postman-bruno-viewer)) - Inspect .postman_collection.json, .postman_environment.json, .bru and bruno.json API collections offline in VS Code, Cursor and Windsurf: endpoints, auth matrix and secret audit.
 - [RabbitMQ Topology & Config](https://vscode.zovo.one/extensions/zovo-rabbitmq-topology-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-rabbitmq-topology-viewer)) - Inspect RabbitMQ definitions.json, rabbitmq.conf, advanced.config and enabled_plugins offline in VS Code, Cursor and Windsurf: exchanges, queues, bindings, vhosts, TLS and credential hygiene.
 - [SonarQube & Semgrep Viewer](https://vscode.zovo.one/extensions/zovo-sonarqube-semgrep-config-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-sonarqube-semgrep-config-viewer)) - Inspect sonar-project.properties, .semgrep.yml, .snyk and codeql-config.yml offline in VS Code, Cursor and Windsurf: SAST rule matrix, exclusion blind-spots and scanner security audit.
-
 - [Apache & .htaccess Auditor](https://vscode.zovo.one/extensions/zovo-apache-htaccess-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-apache-htaccess-auditor)) - Inspect .htaccess, httpd.conf, apache2.conf, httpd-vhosts.conf and httpd-ssl.conf offline in VS Code: directory listings, TLS, CORS, proxy and PHP flags.
 - [Docker Daemon & Bake Auditor](https://vscode.zovo.one/extensions/zovo-docker-daemon-bake-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-docker-daemon-bake-auditor)) - Inspect daemon.json, docker-bake.hcl, docker-bake.json, buildkitd.toml, registries.conf and containers.conf offline in VS Code: insecure registries, unencrypted TCP sockets, privileged entitlements and leaked build args.
 - [Gunicorn & Uvicorn Auditor](https://vscode.zovo.one/extensions/zovo-gunicorn-uvicorn-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-gunicorn-uvicorn-auditor)) - Inspect gunicorn.conf.py, uvicorn.json, uwsgi.ini, celeryconfig.py, alembic.ini and supervisord.conf offline in VS Code: pickle RCE, exposed bindings, plaintext DB secrets, root users and reload flags.
@@ -140,6 +139,34 @@ Visualize Kubernetes manifests, Terraform HCL/state, CI/CD pipelines, reverse pr
 - [Ruby Stackprof & Heap Viewer](https://vscode.zovo.one/extensions/zovo-ruby-stackprof-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-ruby-stackprof-viewer)) - Inspect Ruby StackProf .stackprof, rbspy .rbspy, ruby-prof .rubyprof and ObjectSpace .rubyheap files offline in VS Code, Cursor and Windsurf: hot methods, GC pressure, N+1 waits and heap leaks.
 - [Flutter DevTools Trace Viewer](https://vscode.zovo.one/extensions/zovo-flutter-devtools-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-flutter-devtools-viewer)) - Inspect Flutter DevTools and Dart VM .flutter-trace.json, .dart-profile.json, .devtools.json and .vm-profile.json files offline in VS Code, Cursor and Windsurf: frame jank, CPU hotspots and leaks.
 - [Xdebug & Cachegrind Viewer](https://vscode.zovo.one/extensions/zovo-xdebug-cachegrind-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-xdebug-cachegrind-viewer)) - Inspect cachegrind.out, callgrind.out and xdebug.ini files offline in VS Code, Cursor and Windsurf: hot functions, inclusive and self cost, call counts, discover_client_host SSRF risks and production Xdebug exposure.
+- [Cargo Clippy Viewer](https://vscode.zovo.one/extensions/zovo-cargo-clippy-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-cargo-clippy-viewer)) - Inspect Rust Cargo Clippy and rustc JSON diagnostic streams and build logs offline: compiler errors, unsafe lints, autofixes, crate hotspots, and secret leaks.
+- [Cargo Lock & Tree Viewer](https://vscode.zovo.one/extensions/zovo-cargo-lock-tree-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-cargo-lock-tree-viewer)) - Inspect Rust Cargo.lock, cargo metadata JSON, and cargo tree outputs offline: duplicate crates, git sources, missing checksums, build scripts, and leaks.
+- [CI Build Log Viewer](https://vscode.zovo.one/extensions/zovo-ci-build-log-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-ci-build-log-viewer)) - Inspect GitHub Actions, GitLab CI, and timestamped build logs offline: step timings, slowest stages, errors, warnings, exit codes, path leaks, and secrets.
+- [Compile Commands DB Viewer](https://vscode.zovo.one/extensions/zovo-compile-commands-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-compile-commands-viewer)) - Inspect Clang, CMake, Ninja, and Bear compile_commands.json and compile_flags.txt offline: flags, includes, defines, standard mismatches, path leaks, and secrets.
+- [Docker BuildKit Viewer](https://vscode.zovo.one/extensions/zovo-docker-buildkit-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-docker-buildkit-viewer)) - Inspect Docker BuildKit and buildx build logs offline: stages, step timings, cache hits, exit errors, slow layers, path leaks, and secrets.
+- [Docker & OCI Image Viewer](https://vscode.zovo.one/extensions/zovo-docker-image-inspect-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-docker-image-inspect-viewer)) - Inspect docker inspect, OCI manifest, image config, and dive JSON reports offline: layer bloat, root user, exposed ports, missing healthchecks, and leaks.
+- [Dotnet TRX Report Viewer](https://vscode.zovo.one/extensions/zovo-dotnet-trx-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-dotnet-trx-viewer)) - Inspect Visual Studio and dotnet test TRX XML reports and test logs offline: failures, stack traces, slow tests, skip rates, path leaks, and secrets.
+- [GDB Backtrace Viewer](https://vscode.zovo.one/extensions/zovo-gdb-backtrace-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-gdb-backtrace-viewer)) - Inspect GDB and LLDB crash backtraces offline: signals, faulting frames, multi-thread stacks, mutex waits, stripped symbols, path leaks, and secrets.
+- [Go Goroutine Dump Viewer](https://vscode.zovo.one/extensions/zovo-go-goroutine-dump-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-go-goroutine-dump-viewer)) - Inspect Go pprof goroutine dumps, SIGQUIT stack traces, and panic logs offline: wait states, stuck goroutines, mutex contention, leak clusters, and secrets.
+- [Go Test & Trace Viewer](https://vscode.zovo.one/extensions/zovo-go-test-trace-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-go-test-trace-viewer)) - Inspect Go test -json streams, -race logs, -gcflags=-m escape analysis, and go.work files offline: failures, slow tests, races, heap escapes, and leaks.
+- [Gradle Profile Viewer](https://vscode.zovo.one/extensions/zovo-gradle-profile-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-gradle-profile-viewer)) - Inspect Gradle build profile, build-scan, and task timing reports offline: task cache hits, slow tasks, configuration overhead, path leaks, and secrets.
+- [Java Bytecode Viewer](https://vscode.zovo.one/extensions/zovo-java-bytecode-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-java-bytecode-viewer)) - Inspect javap classfile disassembly and JVM bytecode offline: method sizes, constant pool, opcodes, JIT inline limits, unsafe calls, path leaks, and secrets.
+- [JMH & JFR Bench Viewer](https://vscode.zovo.one/extensions/zovo-jmh-jfr-bench-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-jmh-jfr-bench-viewer)) - Inspect Java JMH benchmark results, JFR flight recording JSON, and async-profiler reports offline: variance, GC pauses, lock contention, and leaks.
+- [JS Test Report Viewer](https://vscode.zovo.one/extensions/zovo-js-test-report-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-js-test-report-viewer)) - Inspect Vitest, Jest, Playwright, and CTRF JSON test reports offline: failures, flaky retries, slow specs, timeouts, skipped debt, path leaks, and secrets.
+- [JVM Crash Log Viewer](https://vscode.zovo.one/extensions/zovo-jvm-crash-log-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-jvm-crash-log-viewer)) - Inspect HotSpot and OpenJDK hs_err_pid crash logs offline: fatal signals, crashing frames, native and Java stacks, threads, heap/GC, VM flags, and leaks.
+- [JVM Heap Histogram Viewer](https://vscode.zovo.one/extensions/zovo-jvm-heap-histogram-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-jvm-heap-histogram-viewer)) - Inspect jmap -histo, jcmd GC.class_histogram, and heap dominator JSON exports offline: decoded JVM class names, retained memory, leak suspects, and secrets.
+- [Kubernetes Events & Pod Viewer](https://vscode.zovo.one/extensions/zovo-k8s-events-status-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-k8s-events-status-viewer)) - Inspect kubectl get events, pod status JSON, and kubectl describe dumps offline: CrashLoopBackOff, OOMKilled, ImagePullBackOff, restarts, root pods, and leaks.
+- [Lint Report Viewer](https://vscode.zovo.one/extensions/zovo-lint-report-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-lint-report-viewer)) - Inspect ESLint, Ruff, ShellCheck, and JSON lint reports offline: error hotspots, security rules, auto-fixable debt, suppressed rules, path leaks, and secrets.
+- [LLVM IR Viewer](https://vscode.zovo.one/extensions/zovo-llvm-ir-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-llvm-ir-viewer)) - Inspect LLVM IR (.ll, .llvm) and Machine IR (.mir) modules offline: functions, basic blocks, callees, globals, optnone and UB traps, paths, and secrets.
+- [LLVM Opt Remarks & IR Viewer](https://vscode.zovo.one/extensions/zovo-llvm-opt-remarks-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-llvm-opt-remarks-viewer)) - Inspect Clang, LLVM, and rustc .opt.yaml remarks, .remarks.json reports, and .ll LLVM IR modules offline: missed inlining, vectorization, hotness, and leaks.
+- [Maven Dependency Tree Viewer](https://vscode.zovo.one/extensions/zovo-maven-deptree-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-maven-deptree-viewer)) - Inspect mvn dependency:tree and gradle dependencies outputs offline: version conflicts, transitive depth, SNAPSHOT leaks, legacy CVE coordinates, and secrets.
+- [Node Diagnostic Report Viewer](https://vscode.zovo.one/extensions/zovo-node-report-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-node-report-viewer)) - Inspect Node.js diagnostic report JSON files offline: V8 heap spaces, JS and native stacks, libuv handle leaks, resource usage, path leaks, and env secrets.
+- [Pytest Report Viewer](https://vscode.zovo.one/extensions/zovo-pytest-report-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-pytest-report-viewer)) - Inspect pytest-json-report JSON and pytest verbose logs offline: failures, setup errors, slow tests, flaky reruns, local path leaks, and secrets.
+- [Python Traceback Viewer](https://vscode.zovo.one/extensions/zovo-python-traceback-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-python-traceback-viewer)) - Inspect Python exception tracebacks, chained errors, and faulthandler crash dumps offline: root causes, user frames, recursion loops, path leaks, and secrets.
+- [RSpec Report Viewer](https://vscode.zovo.one/extensions/zovo-rspec-report-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-rspec-report-viewer)) - Inspect RSpec JSON, RSpec logs, and Minitest test reports offline: failures, backtraces, slow examples, pending rates, path leaks, and secrets.
+- [Strace & Ltrace Viewer](https://vscode.zovo.one/extensions/zovo-strace-ltrace-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-strace-ltrace-viewer)) - Inspect strace, ltrace, and dtruss system-call traces offline: latency hotspots, errno failures, fatal signals, file and socket I/O, path leaks, and secrets.
+- [Terraform Plan JSON Viewer](https://vscode.zovo.one/extensions/zovo-tfplan-diff-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-tfplan-diff-viewer)) - Inspect Terraform and OpenTofu plan JSON exports offline: resource creates, replaces, destroys, drift, IAM risk, public exposure, and leaks.
+- [TypeScript Trace Viewer](https://vscode.zovo.one/extensions/zovo-tsc-trace-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-tsc-trace-viewer)) - Inspect TypeScript compiler generateTrace trace.json and types.json files offline: compile phases, slow checkSourceFile hotspots, type-relation bottlenecks, and path leaks.
 
 ## Security, IAM & Certificates
 
@@ -169,6 +196,9 @@ Audit AWS IAM policies, JWT/JWKS tokens, X.509 certificates, K8s RBAC, OPA Rego,
 - [Launch & Tasks Config Auditor](https://vscode.zovo.one/extensions/zovo-vscode-launch-tasks-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-vscode-launch-tasks-auditor)) - Inspect launch.json, tasks.json, extensions.json and .code-workspace files offline in VS Code, Cursor and Windsurf: folderOpen RCE tasks, exposed debuggers, hardcoded env secrets and workspace trust audits.
 - [GDB & LLDB Config Auditor](https://vscode.zovo.one/extensions/zovo-gdb-lldb-config-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-gdb-lldb-config-auditor)) - Inspect .gdbinit, .lldbinit, gdb.conf and lldb.cfg offline in VS Code, Cursor and Windsurf: auto-load safe-path RCE, cwd lldbinit, cleartext remote targets, shell hooks and leaked env secrets.
 - [Vim & Tmux Config Auditor](https://vscode.zovo.one/extensions/zovo-vim-tmux-config-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-vim-tmux-config-auditor)) - Inspect .vimrc, init.vim, init.lua and .tmux.conf offline in VS Code, Cursor and Windsurf: modeline and exrc RCE, curl|sh hooks, plaintext HTTP plugins, OSC 52 passthrough and leaked secrets.
+- [Dep Audit Report Viewer](https://vscode.zovo.one/extensions/zovo-dep-audit-report-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-dep-audit-report-viewer)) - Inspect npm audit, pip-audit, cargo-audit, OSV-Scanner, and Trivy JSON vulnerability reports offline: CVEs, severity, fix paths, and secret leaks.
+- [Objdump Disassembly Viewer](https://vscode.zovo.one/extensions/zovo-objdump-disasm-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-objdump-disasm-viewer)) - Inspect GNU objdump, llvm-objdump, and otool disassembly dumps offline: function sizes, call targets, unsafe libc calls, stripped symbols, path leaks, and secrets.
+- [Sanitizer Report Viewer](https://vscode.zovo.one/extensions/zovo-sanitizer-report-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-sanitizer-report-viewer)) - Inspect ASan, TSan, UBSan, LSan, and MSan sanitizer logs offline: memory errors, data races, leaks, multi-thread stacks, local paths, and secrets.
 
 ## Data, Databases & ML
 
@@ -229,6 +259,7 @@ Query SQLite, DuckDB, Parquet, Arrow, Postgres, MongoDB, Redis, and inspect GGUF
 - [Conda & Mamba Config Auditor](https://vscode.zovo.one/extensions/zovo-conda-mamba-config-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-conda-mamba-config-auditor)) - Inspect environment.yml, .condarc, meta.yaml and pixi.toml files offline in VS Code: Anaconda defaults compliance, ssl_verify, pinning and pip risks.
 - [Flyway & Liquibase Auditor](https://vscode.zovo.one/extensions/zovo-flyway-liquibase-auditor/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-flyway-liquibase-auditor)) - Inspect flyway.conf, flyway.toml, liquibase.properties and db.changelog XML/YAML files offline in VS Code: credentials, cleanDisabled, TLS and rollbacks.
 - [SQL Explain Plan Viewer](https://vscode.zovo.one/extensions/zovo-sql-explain-plan-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-sql-explain-plan-viewer)) - Inspect PostgreSQL, MySQL, SQLite and SQL Server .explain.json, .explain, .sqlplan and .qplan execution plans offline in VS Code, Cursor and Windsurf: seq scans, disk spills and row drift.
+- [SQL Slow Query Log Viewer](https://vscode.zovo.one/extensions/zovo-sql-slow-query-viewer/) ([Open VSX](https://open-vsx.org/extension/zovo/zovo-sql-slow-query-viewer)) - Inspect MySQL slow query logs, PostgreSQL JSONL slow logs, and pg_stat_statements offline: slow queries, full scans, lock waits, N+1 patterns, and secrets.
 
 ## Office, Docs & Diagrams
 
@@ -496,7 +527,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 324+ offline zero-cloud packages on [Open VSX](https://open-vsx.org/namespace/zovo) (207,000+ downloads, 218,000+ combined reach) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
+Browse all 356 live zero-cloud packages on [Open VSX](https://open-vsx.org/namespace/zovo) (214,900+ downloads, 226,000+ combined reach) or search by file extension at [vscode.zovo.one](https://vscode.zovo.one/).
 
 ## License
 
