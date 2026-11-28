@@ -1,6 +1,6 @@
 # Awesome Offline VS Code & Cursor Tools
 
-A curated directory of **356 live Open VSX extensions and 80 free offline browser micro-tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, **Trae**, and **Open VSX** (**214,900+ Open VSX downloads**, **226,000+ combined reach**).
+A curated directory of **356+ offline zero-cloud Open VSX extensions and 90 free offline browser micro-tools** for **VS Code**, **Cursor**, **Windsurf**, **VSCodium**, **Trae**, and **Open VSX** (**214,900+ Open VSX downloads**, **226,000+ combined reach**).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in.
 
@@ -9,10 +9,10 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 - **Open VSX Hub (Cursor, Windsurf, VSCodium, Trae, Antigravity, Kiro):** [vscode.zovo.one/open-vsx](https://vscode.zovo.one/open-vsx/)
 - **AI-IDE Hubs (4 dedicated guides):** [Cursor](https://vscode.zovo.one/cursor/) | [Windsurf](https://vscode.zovo.one/windsurf/) | [VSCodium](https://vscode.zovo.one/vscodium/) | [Trae](https://vscode.zovo.one/trae/)
 - **Enterprise & Security-First Teams (Zero-Cloud, Team of 5 for $59 once):** [vscode.zovo.one/enterprise](https://vscode.zovo.one/enterprise/)
-- **Full Extension Catalog (356 live Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
-- **Zero-Cloud Browser Tools (80 free offline browser micro-tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
+- **Full Extension Catalog (356+ offline zero-cloud Open VSX extensions):** [vscode.zovo.one](https://vscode.zovo.one/)
+- **Zero-Cloud Browser Tools (90 free offline browser micro-tools, no install):** [vscode.zovo.one/tools](https://vscode.zovo.one/tools/)
 - **Team & Enterprise Offline Guides (100 guides):** [vscode.zovo.one/guides](https://vscode.zovo.one/guides/)
-- **Extension Comparisons (80 comparisons):** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
+- **Extension Comparisons (95 comparisons):** [vscode.zovo.one/compare](https://vscode.zovo.one/compare/)
 - **Open VSX Registry (214,900+ downloads):** [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo)
 
 ## Contents
@@ -23,7 +23,7 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 - [Data, Databases & ML](#data-databases--ml) (55)
 - [Office, Docs & Diagrams](#office-docs--diagrams) (111)
 - [Finance, Healthcare & Embedded](#finance-healthcare--embedded) (32)
-- [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (80)
+- [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) (90)
 - [Installation](#installation)
 - [License](#license)
 
@@ -417,7 +417,7 @@ Decode FIX, SWIFT MT, ISO 20022, ACH, XBRL, HL7, DICOM, FASTQ, CAN DBC, VCD wave
 
 ## Zero-Cloud Browser Tools
 
-Need to inspect a file without installing an editor extension? Use the 80 offline browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/). All parsing runs locally in your browser with zero server uploads.
+Need to inspect a file without installing an editor extension? Use the 90 offline browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/). All parsing runs locally in your browser with zero server uploads.
 
 - [Offline JWT & JWKS Decoder](https://vscode.zovo.one/tools/jwt-decoder/) - Decode JWT headers, payloads, expiry times, alg:none warnings, and JWKS keys locally in your browser.
 - [Offline Cron Expression Explainer & Next-10 Calculator](https://vscode.zovo.one/tools/cron-explainer/) - Translate 5-field cron schedules into plain English and calculate the next 10 UTC run times locally.
@@ -500,14 +500,24 @@ Need to inspect a file without installing an editor extension? Use the 80 offlin
 - [Offline ClickHouse MergeTree DDL, Partition & ORDER BY Auditor](https://vscode.zovo.one/tools/clickhouse-mergetree-ddl-auditor/) - Audit ClickHouse CREATE TABLE MergeTree DDL for high-cardinality PARTITION BY, Nullable sorting keys, missing TTL, String vs LowCardinality, and ORDER BY tuple() locally.
 - [Offline Rust Cargo.toml & deny.toml Supply-Chain Auditor](https://vscode.zovo.one/tools/cargo-toml-deny-auditor/) - Audit Rust Cargo.toml and cargo-deny deny.toml for wildcard or unpinned git dependencies, missing rust-version MSRV, old editions, and release profile hardening locally.
 - [Offline Gradle build.gradle & Maven pom.xml Security Auditor](https://vscode.zovo.one/tools/gradle-maven-pom-auditor/) - Audit Maven pom.xml and Gradle build.gradle/.kts files for SNAPSHOT/dynamic versions, insecure http:// repositories, deprecated jcenter(), and hardcoded credentials locally.
+- [Offline Air-Gapped Open VSX .vsix Allowlist & Rollout Generator](https://vscode.zovo.one/tools/airgapped-openvsx-vsix-rollout-generator/) - Build pinned .vsix install scripts and enterprise allowlists for VS Code, Cursor, Windsurf, and VSCodium locally with zero uploads.
+- [Offline Clang, Ninja & Chrome Trace Bottleneck Finder](https://vscode.zovo.one/tools/clang-ninja-chrome-trace-analyzer/) - Rank slowest Clang -ftime-trace, Ninja .ninja_log, and Chrome Trace Event compilation targets and inspect build parallelism locally.
+- [Offline Go pprof & Python cProfile Hotspot Inspector](https://vscode.zovo.one/tools/go-pprof-python-cprofile-inspector/) - Rank Go pprof -top and Python cProfile functions by flat and cumulative time, highlight heavy call sites, and export JSON summaries locally.
+- [Offline Java Thread Dump & GC Pause Analyzer](https://vscode.zovo.one/tools/java-threaddump-gc-analyzer/) - Group Java jstack thread states, spot blocked locks and deadlocks, and calculate max and p95 JVM GC pause durations locally.
+- [Offline Lighthouse JSON Report Score & Audit Diff Viewer](https://vscode.zovo.one/tools/lighthouse-report-diff-viewer/) - Inspect Lighthouse Performance, Accessibility, Best Practices, and SEO scores alongside Core Web Vitals deltas locally.
+- [Offline OTel & Jaeger Trace JSON Waterfall Inspector](https://vscode.zovo.one/tools/otel-jaeger-trace-waterfall/) - Analyze OpenTelemetry OTLP and Jaeger span durations, service breakdowns, error status codes, and N+1 database loops locally.
+- [Offline Rust Cargo Bench & Build Timings Analyzer](https://vscode.zovo.one/tools/rust-cargo-bench-timings-analyzer/) - Calculate Rust cargo bench and Criterion throughput, spot high benchmark variance, and flag slow proc-macro or build.rs bottlenecks locally.
+- [Offline SQL EXPLAIN Plan Cost & Seq-Scan Analyzer](https://vscode.zovo.one/tools/sql-explain-plan-analyzer/) - Detect expensive PostgreSQL sequential scans, row estimation drift, external disk sorts, and slow nested loops in your browser.
+- [Offline V8 Heap Snapshot Top-Retainer Estimator](https://vscode.zovo.one/tools/v8-heapsnapshot-retainer-estimator/) - Decode V8 .heapsnapshot nodes locally, rank top constructors by shallow bytes, and detect detached DOM nodes and large closures.
+- [Offline VS Code launch.json & tasks.json Workspace Trust Auditor](https://vscode.zovo.one/tools/vscode-launch-tasks-auditor/) - Catch runOn folderOpen auto-execution, risky shell commands, and hardcoded env credentials in launch.json and tasks.json locally.
 
 Additional hubs:
 - Install on Cursor, Windsurf, VSCodium, Trae, Antigravity, and Kiro: [https://vscode.zovo.one/open-vsx/](https://vscode.zovo.one/open-vsx/)
 - Dedicated AI-IDE hubs: [Cursor](https://vscode.zovo.one/cursor/) | [Windsurf](https://vscode.zovo.one/windsurf/) | [VSCodium](https://vscode.zovo.one/vscodium/) | [Trae](https://vscode.zovo.one/trae/)
 - Zero-cloud deployment and offline `.vsix` install guide for teams (Team of 5 for $59 once): [https://vscode.zovo.one/enterprise/](https://vscode.zovo.one/enterprise/)
-- Browse all 80 free offline browser micro-tools: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
+- Browse all 90 free offline browser micro-tools: [https://vscode.zovo.one/tools/](https://vscode.zovo.one/tools/)
 - Read 100 Team & Enterprise offline format guides and troubleshooting references: [https://vscode.zovo.one/guides/](https://vscode.zovo.one/guides/)
-- Compare offline viewers side by side (80 comparisons): [https://vscode.zovo.one/compare/](https://vscode.zovo.one/compare/)
+- Compare offline viewers side by side (95 comparisons): [https://vscode.zovo.one/compare/](https://vscode.zovo.one/compare/)
 
 ## Installation
 
