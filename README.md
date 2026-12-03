@@ -1,6 +1,6 @@
 # Awesome offline VS Code and Cursor tools
 
-A curated directory of 915+ live offline zero-cloud Open VSX and VS Code extensions, 150 free offline browser micro-tools, and 120 offline guides for VS Code, Cursor, Windsurf, VSCodium, Trae, and Open VSX (381,000+ Open VSX downloads).
+A curated directory of 970+ live offline zero-cloud Open VSX and VS Code extensions, 150 free offline browser micro-tools, and 120 offline guides for VS Code, Cursor, Windsurf, VSCodium, Trae, and Open VSX (382,000+ Open VSX downloads).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in. Developers in China, APAC, or air-gapped networks can sideload all 27 top `.vsix` packages directly from [GitHub Releases](https://github.com/theluckystrike/awesome-offline-vscode-cursor-tools/releases/tag/vsix-mirror-2026-12).
 
@@ -12,11 +12,11 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 | Direct VSIX Sideload Mirror (27 top `.vsix` packages for China, APAC, and air-gapped teams) | [GitHub Releases](https://github.com/theluckystrike/awesome-offline-vscode-cursor-tools/releases/tag/vsix-mirror-2026-12) |
 | AI-IDE Hubs (4 dedicated guides) | [Cursor](https://vscode.zovo.one/cursor/) / [Windsurf](https://vscode.zovo.one/windsurf/) / [VSCodium](https://vscode.zovo.one/vscodium/) / [Trae](https://vscode.zovo.one/trae/) |
 | Enterprise and Security-First Teams (Zero-Cloud licensing) | [vscode.zovo.one/enterprise](https://vscode.zovo.one/enterprise/) |
-| Full Extension Catalog (915+ offline zero-cloud Open VSX extensions) | [vscode.zovo.one](https://vscode.zovo.one/) |
+| Full Extension Catalog (970+ offline zero-cloud Open VSX extensions) | [vscode.zovo.one](https://vscode.zovo.one/) |
 | Zero-Cloud Browser Tools (150 free offline browser micro-tools, no install) | [vscode.zovo.one/tools](https://vscode.zovo.one/tools/) |
 | Team and Enterprise Offline Guides (120 guides) | [vscode.zovo.one/guides](https://vscode.zovo.one/guides/) |
 | Extension Comparisons (95 comparisons) | [vscode.zovo.one/compare](https://vscode.zovo.one/compare/) |
-| Open VSX Registry (381,000+ downloads) | [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo) |
+| Open VSX Registry (382,000+ downloads) | [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo) |
 
 ## Contents
 
@@ -1136,7 +1136,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 915+ live zero-cloud packages on [Open VSX](https://open-vsx.org/namespace/zovo) (381,000+ downloads) or the [Open VSX Hub](https://vscode.zovo.one/open-vsx/), try all 150 free browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/), or read 120 offline guides at [vscode.zovo.one/guides](https://vscode.zovo.one/guides/).
+Browse all 970+ live zero-cloud packages on [Open VSX](https://open-vsx.org/namespace/zovo) (382,000+ downloads) or the [Open VSX Hub](https://vscode.zovo.one/open-vsx/), try all 150 free browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/), or read 120 offline guides at [vscode.zovo.one/guides](https://vscode.zovo.one/guides/).
 
 ## License
 
