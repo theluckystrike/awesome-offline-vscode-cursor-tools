@@ -1,6 +1,6 @@
 # Awesome offline VS Code and Cursor tools
 
-A curated directory of 489 live offline zero-cloud Open VSX and VS Code extensions, 150 free offline browser micro-tools, and 120 offline guides for VS Code, Cursor, Windsurf, VSCodium, Trae, and Open VSX (296,000+ Open VSX downloads).
+A curated directory of 517 live offline zero-cloud Open VSX and VS Code extensions, 150 free offline browser micro-tools, and 120 offline guides for VS Code, Cursor, Windsurf, VSCodium, Trae, and Open VSX (306,000+ Open VSX downloads).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in. Developers in China, APAC, or air-gapped networks can also sideload top `.vsix` packages directly from [GitHub Releases](https://github.com/theluckystrike/awesome-offline-vscode-cursor-tools/releases/tag/vsix-mirror-2026-12).
 
@@ -12,22 +12,22 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 | Direct VSIX Sideload Mirror (China, APAC, and air-gapped networks) | [GitHub Releases](https://github.com/theluckystrike/awesome-offline-vscode-cursor-tools/releases/tag/vsix-mirror-2026-12) |
 | AI-IDE Hubs (4 dedicated guides) | [Cursor](https://vscode.zovo.one/cursor/) / [Windsurf](https://vscode.zovo.one/windsurf/) / [VSCodium](https://vscode.zovo.one/vscodium/) / [Trae](https://vscode.zovo.one/trae/) |
 | Enterprise and Security-First Teams (Zero-Cloud licensing) | [vscode.zovo.one/enterprise](https://vscode.zovo.one/enterprise/) |
-| Full Extension Catalog (489 offline zero-cloud Open VSX extensions) | [vscode.zovo.one](https://vscode.zovo.one/) |
+| Full Extension Catalog (517 offline zero-cloud Open VSX extensions) | [vscode.zovo.one](https://vscode.zovo.one/) |
 | Zero-Cloud Browser Tools (150 free offline browser micro-tools, no install) | [vscode.zovo.one/tools](https://vscode.zovo.one/tools/) |
 | Team and Enterprise Offline Guides (120 guides) | [vscode.zovo.one/guides](https://vscode.zovo.one/guides/) |
 | Extension Comparisons (95 comparisons) | [vscode.zovo.one/compare](https://vscode.zovo.one/compare/) |
-| Open VSX Registry (296,000+ downloads) | [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo) |
+| Open VSX Registry (306,000+ downloads) | [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo) |
 
 ## Contents
 
 | Section | Count |
 | --- | --- |
-| [AI-IDE and MCP](#ai-ide-and-mcp) | 50 |
-| [DevOps, Cloud, and IaC](#devops-cloud-and-iac) | 155 |
-| [Security, IAM, and Certificates](#security-iam-and-certificates) | 54 |
-| [Data, Databases, and ML](#data-databases-and-ml) | 71 |
-| [Office, Docs, and Diagrams](#office-docs-and-diagrams) | 113 |
-| [Finance, Healthcare, and Embedded](#finance-healthcare-and-embedded) | 46 |
+| [AI-IDE and MCP](#ai-ide-and-mcp) | 58 |
+| [DevOps, Cloud, and IaC](#devops-cloud-and-iac) | 160 |
+| [Security, IAM, and Certificates](#security-iam-and-certificates) | 56 |
+| [Data, Databases, and ML](#data-databases-and-ml) | 74 |
+| [Office, Docs, and Diagrams](#office-docs-and-diagrams) | 115 |
+| [Finance, Healthcare, and Embedded](#finance-healthcare-and-embedded) | 54 |
 | [Zero-Cloud Browser Tools](#zero-cloud-browser-tools) | 150 |
 | [Installation](#installation) | CLI |
 | [License](#license) | CC0 |
@@ -88,6 +88,14 @@ Inspect MCP configs, AI rules, Claude hooks, agent histories, and local usage wi
 | [Tool Call Replay](https://vscode.zovo.one/extensions/zovo-tool-call-replay/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-tool-call-replay) | Offline Tool Call Replay for VS Code, Cursor, Windsurf, Trae, and VSCodium. Two-model tool trajectory diff and JSON regression bundle export. |
 | [URDF Xacro Viewer](https://vscode.zovo.one/extensions/zovo-urdf-xacro-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-urdf-xacro-viewer) | Offline URDF Xacro Viewer for VS Code, Cursor, Windsurf, Trae, and VSCodium. URDF/Xacro kinematic/inertia validator, collision diff, TF tree export. |
 | [Git Worktree Multi-Agent Board](https://vscode.zovo.one/extensions/zovo-worktree-orchestrator/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-worktree-orchestrator) | Offline Git Worktree Multi-Agent Board for VS Code, Cursor, Windsurf, Trae, and VSCodium. Audit parallel branches, dirty worktrees, overlapping file conflicts, and bulk merge safety. |
+| [AI Prompt Eval & Regression Diff Studio](https://vscode.zovo.one/extensions/zovo-ai-prompt-eval-diff/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-ai-prompt-eval-diff) | Offline side-by-side AI prompt evaluation matrix and regression diff viewer for JSON, JSONL, and CSV eval runs in VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [Claude Code & Agent Transcript Auditor](https://vscode.zovo.one/extensions/zovo-claude-code-transcript-auditor/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-claude-code-transcript-auditor) | Offline auditor for Claude Code and AI coding agent JSONL transcripts. Inspect tool calls, token spend, cache hit rate, file edits, risky commands, and secret leaks locally. |
+| [Local API & MCP Studio](https://vscode.zovo.one/extensions/zovo-local-api-mcp-studio/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-local-api-mcp-studio) | Offline Postman, Thunder Client, OpenAPI, and HTTP collection viewer with local request preview, MCP tool export, and secret scrubbing for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [MCP Tool Schema Validator & Offline Benchmark](https://vscode.zovo.one/extensions/zovo-mcp-schema-bench/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-mcp-schema-bench) | Offline MCP tool schema validator, prompt token budget estimator, and JSON-RPC latency benchmark for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [AI PR Blast Radius](https://vscode.zovo.one/extensions/zovo-ai-pr-blast-radius/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-ai-pr-blast-radius) | Offline AI-edit git diff inspector, static call-graph blast radius analyzer, secret and API breaking-change gate, and PR sign-off exporter for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [LangGraph & Agent Execution Trace Viewer](https://vscode.zovo.one/extensions/zovo-langgraph-trace-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-langgraph-trace-viewer) | Offline LangGraph, LangChain, and AutoGen execution trace DAG and timeline visualizer for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [RAG Chunk & Overlap Visualizer](https://vscode.zovo.one/extensions/zovo-rag-chunk-visualizer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-rag-chunk-visualizer) | Offline RAG document chunking and overlap window visualizer for VS Code, Cursor, Windsurf, Trae, and VSCodium. Inspect token counts, mid-sentence cuts, duplicates, and retrieval diagnostics. |
+| [Figma MCP Token and SVG Bridge](https://vscode.zovo.one/extensions/zovo-figma-mcp-token-bridge/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-figma-mcp-token-bridge) | Offline Figma Variables, W3C Design Tokens, and SVG inspector with WCAG contrast checks, CSS and Tailwind export, React TSX extraction, and MCP prompt bundles for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
 
 ## DevOps, Cloud, and IaC
 
@@ -250,6 +258,11 @@ Visualize Kubernetes manifests, Terraform HCL and state, CI/CD pipelines, revers
 | [Lint Report Viewer](https://vscode.zovo.one/extensions/zovo-lint-report-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-lint-report-viewer) | Inspect ESLint, Ruff, ShellCheck and JSON lint reports offline, error hotspots, security rules, auto-fixable debt, suppressed rules, path leaks and secrets. |
 | [Python Wheel Package Viewer](https://vscode.zovo.one/extensions/zovo-python-wheel-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-python-wheel-viewer) | Inspect Python .whl wheel archives offline. Surface METADATA, WHEEL tags, RECORD SHA-256 hashes, native binaries, and Requires-Dist dependencies. |
 | [Strace & Ltrace Viewer](https://vscode.zovo.one/extensions/zovo-strace-ltrace-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-strace-ltrace-viewer) | Inspect strace, ltrace and dtruss system-call traces offline, latency hotspots, errno failures, fatal signals, file/socket I/O, path leaks and secrets. |
+| [Zovo API Testing & Protocol Pack](https://vscode.zovo.one/extensions/zovo-api-testing-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-api-testing-pack) | Install ten offline Zovo tools for REST clients, HTTP load testing, OpenAPI, AsyncAPI, Postman, HAR, GraphQL, gRPC and JWT. |
+| [Offline K8s Lens Cluster Studio](https://vscode.zovo.one/extensions/zovo-k8s-lens-cluster-studio/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-k8s-lens-cluster-studio) | Offline Kubernetes manifest, Helm chart, and cluster snapshot studio for VS Code, Cursor, Windsurf, Trae, and VSCodium. Audit RBAC, resource limits, and pod health locally. |
+| [Offline GitLens Blame Heatmap](https://vscode.zovo.one/extensions/zovo-gitlens-blame-heatmap/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-gitlens-blame-heatmap) | Offline git blame age heatmap, author ownership breakdown, and commit diff timeline for VS Code, Cursor, Windsurf, Trae, and VSCodium with zero telemetry. |
+| [Offline Sourcetrail Call Graph](https://vscode.zovo.one/extensions/zovo-sourcetrail-callgraph/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-sourcetrail-callgraph) | Offline codebase call graph and symbol dependency explorer for TypeScript, JavaScript, Python, Go, and Rust inside VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [Offline Wallaby Live Test Runner](https://vscode.zovo.one/extensions/zovo-wallaby-live-test-runner/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-wallaby-live-test-runner) | Offline live test coverage and inline result gutter for VS Code, Cursor, Windsurf, Trae, and VSCodium. Parse Jest, Vitest, Node TAP, LCOV, and Istanbul reports locally. |
 
 ## Security, IAM, and Certificates
 
@@ -311,6 +324,8 @@ Audit IAM policies, X.509 certificates, JWTs, SSH configs, SBOMs, SARIF reports,
 | [GraphQL Schema & Operation Inspector](https://vscode.zovo.one/extensions/zovo-graphql-schema-inspector/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-graphql-schema-inspector) | Inspect GraphQL SDL schemas and operations offline in VS Code. Audit nesting depth, unbounded list N+1 risks, missing pagination args, missing deprecated reasons and introspection risks. |
 | [Offline REST & HTTP API Client](https://vscode.zovo.one/extensions/zovo-api-client-offline/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-api-client-offline) | Offline zero-dependency HTTP and REST collection parser, cURL generator, and security auditor for .http, .rest, .bru, and Postman collections. |
 | [Zovo DevSecOps & Cloud Pack](https://vscode.zovo.one/extensions/zovo-devsecops-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-devsecops-pack) | Install eight offline Zovo auditors for Docker, Helm, Kubernetes, Terraform, CI pipelines, OpenAPI, WireGuard and secrets. |
+| [SPDX CycloneDX VEX SBOM Compliance Auditor](https://vscode.zovo.one/extensions/zovo-spdx-vex-compliance-auditor/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-spdx-vex-compliance-auditor) | Offline SBOM license matrix, VEX vulnerability status tracker, NTIA minimum elements checker, and policy gate reporter for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [SOC 2 and ISO 27001 Offline Evidence Collector](https://vscode.zovo.one/extensions/zovo-soc2-evidence-collector/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-soc2-evidence-collector) | Air-gapped SOC 2 and ISO 27001 compliance control checklist, evidence bundle indexer, and audit-ready Markdown or JSON packager for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
 
 ## Data, Databases, and ML
 
@@ -389,6 +404,9 @@ Open SQLite, DuckDB, Parquet, Arrow, HDF5, NetCDF, Safetensors, GGUF, ONNX, and 
 | [Offline Database & SQL Client Studio](https://vscode.zovo.one/extensions/zovo-db-client-offline/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-db-client-offline) | Inspect SQLite binary headers, SQL/DDL schemas, DBML models, foreign keys, indexes, and destructive query risks completely offline in VS Code. |
 | [Zovo Scientific, ML & 3D CAD Pack](https://vscode.zovo.one/extensions/zovo-scientific-cad-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-scientific-cad-pack) | Install eight offline Zovo viewers for NumPy, ONNX, Safetensors, HDF5, NetCDF, TIFF, 3D models, DXF, Quarto and LaTeX. |
 | [Zovo Data & SQL Studio Pack](https://vscode.zovo.one/extensions/zovo-data-sql-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-data-sql-pack) | Install eight offline Zovo tools for SQLite, DuckDB, Parquet, Avro, ORC, CSV, Excel, Postgres, MySQL and JSON. |
+| [Redis & Postgres Studio](https://vscode.zovo.one/extensions/zovo-redis-postgres-studio/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-redis-postgres-studio) | Offline Redis, Postgres, MySQL, and SQLite dump, schema, EXPLAIN plan, and query table inspector for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [SQL and dbt Migration Guard](https://vscode.zovo.one/extensions/zovo-sql-dbt-migration-guard/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-sql-dbt-migration-guard) | Offline multi-dialect SQL and dbt Jinja model viewer, batch formatter, DROP and table-LOCK migration hazard gate, and CI policy report exporter for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [Notebook Diff and Clean Studio](https://vscode.zovo.one/extensions/zovo-notebook-diff-clean-studio/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-notebook-diff-clean-studio) | Zero-kernel Jupyter .ipynb viewer, visual side-by-side diff, secret and output cleaner, and batch HTML or PDF exporter for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
 
 ## Office, Docs, and Diagrams
 
@@ -509,6 +527,8 @@ Preview and edit DOCX, PPTX, XLSX, PDF, Mermaid, PlantUML, mind maps, subtitles,
 | [Source Map & TSBuild Viewer](https://vscode.zovo.one/extensions/zovo-sourcemap-tsbuild-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-sourcemap-tsbuild-viewer) | Inspect JS/TS/CSS .map source maps and .tsbuildinfo caches offline, embedded sourcesContent bloat, VLQ mappings, path leaks and secrets. |
 | [Tauri & Electron Config View](https://vscode.zovo.one/extensions/zovo-tauri-electron-config-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-tauri-electron-config-viewer) | Inspect tauri.conf.json, electron-builder.yml, electron-builder.json, forge.config.js and capacitor.config.json offline, CSP, allowlist, signing and bundle targets. |
 | [Clang & Ninja Trace Viewer](https://vscode.zovo.one/extensions/zovo-clang-ninja-trace-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-clang-ninja-trace-viewer) | Inspect Clang -ftime-trace, compile_commands.json and .ninja_log build profiles offline, slow templates, heavy headers, unsafe flags and leaked secrets. |
+| [Mermaid Studio Pro](https://vscode.zovo.one/extensions/zovo-mermaid-studio-pro/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-mermaid-studio-pro) | Live offline Mermaid preview for flowchart, sequence, class, state, ER, Gantt, and mindmap diagrams with syntax diagnostics, visual node/edge editor, C4/D2/Draw.io bridge, batch PDF/SVG export, and... |
+| [Offline Figma Token Inspector](https://vscode.zovo.one/extensions/zovo-figma-token-inspector/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-figma-token-inspector) | Offline Figma design token and CSS variable inspector for VS Code, Cursor, Windsurf, Trae, and VSCodium. Check WCAG contrast ratios, spacing scales, and export CSS or Tailwind. |
 
 ## Finance, Healthcare, and Embedded
 
@@ -562,6 +582,14 @@ Decode HL7, FHIR, DICOM, NIfTI, FIX, SWIFT, CAN DBC, ARXML, MDF4, ELF, PE, Gerbe
 | [Offline CPU Profile & Trace Probe](https://vscode.zovo.one/extensions/zovo-console-inline-probe/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-console-inline-probe) | Inspect V8 .cpuprofile, Chrome .trace.json, and .heapsnapshot files offline in VS Code with self-time hotspot flame bars, long task (>50ms) detection, and heap retained size signals. |
 | [Zovo Legal, Healthcare & Office Pack](https://vscode.zovo.one/extensions/zovo-legal-compliance-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-legal-compliance-pack) | Install seven offline Zovo tools for DOCX viewing and editing, PDF redlines, PPTX slides, HIPAA FHIR PHI and PST/OST eDiscovery. |
 | [Zovo Embedded & Automotive Pack](https://vscode.zovo.one/extensions/zovo-embedded-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-embedded-pack) | Install eight offline Zovo tools for Hex, ELF, PE, CAN DBC, AUTOSAR ARXML, MDF4 and C/C++ firmware work. |
+| [OPC UA NodeSet2 XML Inspector](https://vscode.zovo.one/extensions/zovo-opcua-nodeset-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-opcua-nodeset-viewer) | Offline industrial automation OPC UA NodeSet2.xml address-space tree, object and variable types inspector, and reference graph auditor for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [IFC and BIM STEP Schema Inspector](https://vscode.zovo.one/extensions/zovo-ifc-bim-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-ifc-bim-viewer) | Offline AEC and BIM IFC STEP entity tree, property set inspector, spatial hierarchy browser, and quantity takeoff summary for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [Zovo Telecom & 5G Pack](https://vscode.zovo.one/extensions/zovo-telecom-5g-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-telecom-5g-pack) | Install nine offline Zovo tools for ASN.1, PCAP packet captures, X.509 certificates, WireGuard, iptables, DNS and Envoy. |
+| [Zovo Bioinformatics & Medical Pack](https://vscode.zovo.one/extensions/zovo-bio-medical-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-bio-medical-pack) | Install ten offline Zovo tools for DICOM, NIfTI, FASTQ, FASTA, PDB, SDF, HL7, FHIR PHI auditing and HDF5 data. |
+| [Zovo Robotics & ROS2 Pack](https://vscode.zovo.one/extensions/zovo-robotics-ros2-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-robotics-ros2-pack) | Install ten offline Zovo tools for ROS2, URDF, Xacro, MCAP bags, LiDAR point clouds, CAN DBC and C++ robotics builds. |
+| [Zovo Aerospace & Avionics Pack](https://vscode.zovo.one/extensions/zovo-aerospace-avionics-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-aerospace-avionics-pack) | Install ten offline Zovo tools for VCD and FST waveforms, Gerber PCB layouts, STEP CAD, GeoJSON maps, HDF5 and ELF firmware. |
+| [BACnet and Modbus Register Map Viewer](https://vscode.zovo.one/extensions/zovo-bacnet-modbus-viewer/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-bacnet-modbus-viewer) | Offline industrial and BMS protocol frame decoder, Modbus register table inspector, and coil or holding-register diff for VS Code, Cursor, Windsurf, Trae, and VSCodium. |
+| [Zovo Finance & Quant Pack](https://vscode.zovo.one/extensions/zovo-finance-quant-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-finance-quant-pack) | Install ten offline Zovo tools for FIX protocol, ISO 20022, SWIFT MT, XBRL, NACHA ACH, Parquet and DuckDB analysis. |
 
 ## Zero-Cloud Browser Tools
 
@@ -738,7 +766,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 489 live zero-cloud packages on [Open VSX](https://open-vsx.org/namespace/zovo) (296,000+ downloads) or the [Open VSX Hub](https://vscode.zovo.one/open-vsx/), try all 150 free browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/), or read 120 offline guides at [vscode.zovo.one/guides](https://vscode.zovo.one/guides/).
+Browse all 517 live zero-cloud packages on [Open VSX](https://open-vsx.org/namespace/zovo) (306,000+ downloads) or the [Open VSX Hub](https://vscode.zovo.one/open-vsx/), try all 150 free browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/), or read 120 offline guides at [vscode.zovo.one/guides](https://vscode.zovo.one/guides/).
 
 ## License
 
