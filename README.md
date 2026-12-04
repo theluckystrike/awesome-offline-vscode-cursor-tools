@@ -1,6 +1,6 @@
 # Awesome offline VS Code and Cursor tools
 
-A curated directory of 970+ live offline zero-cloud Open VSX and VS Code extensions, 150 free offline browser micro-tools, and 120 offline guides for VS Code, Cursor, Windsurf, VSCodium, Trae, and Open VSX (382,000+ Open VSX downloads).
+A curated directory of 1,150+ live offline zero-cloud Open VSX and VS Code extensions, 150 free offline browser micro-tools, and 120 offline guides for VS Code, Cursor, Windsurf, VSCodium, Trae, and Open VSX (419,000+ Open VSX downloads).
 
 Every tool in this list runs locally on your machine. Files stay on disk with no cloud uploads, no telemetry, and no account sign-in. Developers in China, APAC, or air-gapped networks can sideload all 27 top `.vsix` packages directly from [GitHub Releases](https://github.com/theluckystrike/awesome-offline-vscode-cursor-tools/releases/tag/vsix-mirror-2026-12).
 
@@ -12,18 +12,18 @@ Every tool in this list runs locally on your machine. Files stay on disk with no
 | Direct VSIX Sideload Mirror (27 top `.vsix` packages for China, APAC, and air-gapped teams) | [GitHub Releases](https://github.com/theluckystrike/awesome-offline-vscode-cursor-tools/releases/tag/vsix-mirror-2026-12) |
 | AI-IDE Hubs (4 dedicated guides) | [Cursor](https://vscode.zovo.one/cursor/) / [Windsurf](https://vscode.zovo.one/windsurf/) / [VSCodium](https://vscode.zovo.one/vscodium/) / [Trae](https://vscode.zovo.one/trae/) |
 | Enterprise and Security-First Teams (Zero-Cloud licensing) | [vscode.zovo.one/enterprise](https://vscode.zovo.one/enterprise/) |
-| Full Extension Catalog (970+ offline zero-cloud Open VSX extensions) | [vscode.zovo.one](https://vscode.zovo.one/) |
+| Full Extension Catalog (1,150+ offline zero-cloud Open VSX extensions) | [vscode.zovo.one](https://vscode.zovo.one/) |
 | Zero-Cloud Browser Tools (150 free offline browser micro-tools, no install) | [vscode.zovo.one/tools](https://vscode.zovo.one/tools/) |
 | Team and Enterprise Offline Guides (120 guides) | [vscode.zovo.one/guides](https://vscode.zovo.one/guides/) |
 | Extension Comparisons (95 comparisons) | [vscode.zovo.one/compare](https://vscode.zovo.one/compare/) |
-| Open VSX Registry (382,000+ downloads) | [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo) |
+| Open VSX Registry (419,000+ downloads) | [open-vsx.org/namespace/zovo](https://open-vsx.org/namespace/zovo) |
 
 ## Contents
 
 | Section | Count |
 | --- | --- |
 | [Featured workflow-gated releases](#featured-workflow-gated-releases) | Highlights |
-| [Extension Packs](#extension-packs) | 30 |
+| [Extension Packs](#extension-packs) | 35 |
 | [AI-IDE and MCP](#ai-ide-and-mcp) | 321 |
 | [DevOps, Cloud, and IaC](#devops-cloud-and-iac) | 159 |
 | [Security, IAM, and Certificates](#security-iam-and-certificates) | 59 |
@@ -108,6 +108,11 @@ Install curated bundles of offline Zovo extensions in one click for AI-IDE, DevS
 | [FinTech and Billing Ops Extension Pack](https://vscode.zovo.one/extensions/zovo-fintech-billing-ops-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-fintech-billing-ops-pack) | Curated offline Extension Pack of 8 Zovo extensions for FinTech, payments infrastructure, and SaaS billing engineering teams. Works in VS Code, Cursor, Windsurf, Trae, and VSCodium with zero... |
 | [Kubernetes Platform Ops Extension Pack](https://vscode.zovo.one/extensions/zovo-kubernetes-platform-ops-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-kubernetes-platform-ops-pack) | Curated offline Extension Pack of 8 Zovo extensions for Kubernetes, SRE, and internal developer platform teams. Works in VS Code, Cursor, Windsurf, Trae, and VSCodium with zero cloud accounts. |
 | [Multi-Agent LLM Ops Extension Pack](https://vscode.zovo.one/extensions/zovo-multi-agent-llm-ops-pack/) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-multi-agent-llm-ops-pack) | Curated offline Extension Pack of 8 Zovo extensions for Multi-agent LLM, AI-IDE, and AI platform engineering teams. Works in VS Code, Cursor, Windsurf, Trae, and VSCodium with zero cloud... |
+| [Zovo W9 Embedded & Automotive Team Pack](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-embedded-automotive) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-embedded-automotive) | Install 8 live offline Zovo extensions for CAN DBC, AUTOSAR ARXML, MDF4, ELF/PE, Hex, CAN-FD/J1939, IEC 62443, and EtherCAT workflows. |
+| [Zovo W9 AI-Ops & Inference Team Pack](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-ai-ops-inference) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-ai-ops-inference) | Install 8 live offline Zovo extensions for AI PR blast radius, MCP debugging, LLM eval benchmarks, SGLang, TensorRT-LLM, NeMo Guardrails, and OTLP traces. |
+| [Zovo W9 Cloud Security & Zero-Trust Team Pack](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-cloud-sec-zero-trust) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-cloud-sec-zero-trust) | Install 8 live offline Zovo extensions for AWS SCP, Cilium eBPF, Sentinel KQL, Sigma SIEM, IAM least privilege, and Kubernetes RBAC. |
+| [Zovo W9 Database, SQL & dbt Team Pack](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-database-sql-dbt) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-database-sql-dbt) | Install 8 live offline Zovo extensions for SQL and dbt migration guards, Postgres, Redis, DuckDB, Parquet, SQLite, EXPLAIN plans, and RLS locks. |
+| [Zovo W9 Enterprise Compliance & GRC Team Pack](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-enterprise-grc) | [Open VSX](https://open-vsx.org/extension/zovo/zovo-pack-5kw9-enterprise-grc) | Install 8 live offline Zovo extensions for SOC 2, ISO 27001, HIPAA, PCI-DSS, EU DORA, GDPR, ISO 42001, and ISO 26262 workflows. |
 
 ## AI-IDE and MCP
 
@@ -1136,7 +1141,7 @@ windsurf --install-extension zovo.<extension-slug>
 codium --install-extension zovo.<extension-slug>
 ```
 
-Browse all 970+ live zero-cloud packages on [Open VSX](https://open-vsx.org/namespace/zovo) (382,000+ downloads) or the [Open VSX Hub](https://vscode.zovo.one/open-vsx/), try all 150 free browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/), or read 120 offline guides at [vscode.zovo.one/guides](https://vscode.zovo.one/guides/).
+Browse all 1,150+ live zero-cloud packages on [Open VSX](https://open-vsx.org/namespace/zovo) (419,000+ downloads) or the [Open VSX Hub](https://vscode.zovo.one/open-vsx/), try all 150 free browser tools at [vscode.zovo.one/tools](https://vscode.zovo.one/tools/), or read 120 offline guides at [vscode.zovo.one/guides](https://vscode.zovo.one/guides/).
 
 ## License
 
